@@ -1,0 +1,89 @@
+---
+layout: post
+title: "Update: Man City contact Pro Ref over five incidents in Arsenal draw"
+date: 2026-11-30T18:08:40
+author: "badely"
+categories: [News]
+tags: []
+excerpt: "Manchester City ask for an explanation over five incidents during Sunday's draw with Arsenal in a letter to the Premier League referees' body."
+image: assets/images/d10d0e5f2824ba4d66669d500ccefd89.jpg
+---
+
+According to new developments, This video can not be played
+
+'Clear as day!' - pundits baffled by Gyokeres handball call
+
+Manchester City have asked for an explanation over five incidents during Sunday's draw with Arsenal in a letter to the Premier League referees' body.
+
+They also questioned why there has not been an immediate statement like the apology given by Pro Ref to Manchester United after Erling Haaland's controversial winning goal in the Manchester derby in September.
+
+Senior City officials were in touch with Pro Ref on Sunday and are said to have had assurances this would be treated with seriousness - but City insiders claim they have heard nothing more since then, and their opinion has not softened on this.
+
+City officials believe the match, which ended 2-2, has enraged the wider world of football -  not just their fanbase.
+
+The most contentious decision came during stoppage time, when the video assistant referee (VAR) supported the referee's decision not to award City a penalty for a handball by Arsenal striker Viktor Gyokeres.
+
+The five incidents are:
+
+A possible Gyokeres handball which prevented a headed goal from Josko Gvardiol in the last minute of stoppage time
+
+Incidents in which Jurrien Timber and Bruno Guimaraes may have pulled Jeremy Doku's hair
+
+A challenge on City goalkeeper Gianluigi Donnarumma before Timber scored the Gunners' second equaliser
+
+A Max Dowman challenge on Marc Guehi late in the second half
+
+Football Daily podcast - did VAR fail Man City?
+
+This video can not be played
+
+Did Gabriel foul Donnarumma on Arsenal equaliser?
+
+Manchester City released a statement after Sunday's game, expressing their "disappointment" and intent to write Pro Ref on Monday "to request a full explanation of the key decisions in the game, including both the on-field decision-making processes and the application of VAR".
+
+The statement added: "We expect a detailed response, and we will continue to represent and defend the interests of the club, our players and our supporters."
+
+City manager Enzo Maresca added: "Today it's not just a penalty, it's the red card [on] Doku, it's the goal that we conceded with the elbow behind Gigio's neck. So many things but a matter of unlucky decisions and hopefully in the future we can be more lucky.
+
+"We are going to wait for the apology now."
+
+After City's Manchester derby win at Old Trafford in September, Pro Ref apologised to United later that day, saying there was an "error of judgement" over the game's only goal.
+
+Erling Haaland scored from a Gvardiol cross but there was debate as to whether the offside Enzo Fernandez, diving at the ball in a more central position, was interfering with play.
+
+BBC Sport has been told that one reason there has been no public statement is that the two cases are considered to be different.
+
+For example, the failure to intervene in the Manchester derby was considered to be an error in the VAR process - with a clear offside not spotted.
+
+The Gyokeres incident is being viewed as more open to interpretation, rather an egregious error, and Pro Ref will await the verdict of the Key Match Incidents (KMI) Panel, which reviews all major decisions.
+
+What is the Premier League's KMI Panel and how does it work?
+
+During the game, the VAR Darren England reviewed the Gyokeres incident and deemed his arms were in a natural position so it was not a handball offence. 
+
+"It may hit a hand. I don't think it's deliberate," referee John Brooks said to the VAR.
+
+After just over a minute of deliberation, the VAR decided to back the on-field decision.
+
+"It's the left hand, left hand, tucked in," England said.
+
+Asked about Manchester City's letter, former Premier League referee Graham Scott told BBC Radio 5 Live: "These charades of clubs writing letters and protesting, I find it very tiresome.
+
+"Fans of individual clubs in those circumstances will disagree with me. To what end?
+
+"It's just all part of the pantomime that everyone's got a grievance and it's generally the case that I think 19 teams in the Premier League think they would be higher if it weren't for the refs.
+
+"We haven't got it in for anyone. It's not in our DNA, not the way we're hardwired in our decades of training to get to the top."
+
+This video can not be played
+
+VAR controversy prevails as Arsenal and Man City play out stalemate
+
+Follow Manchester City on BBC Sounds
+
+Pre-match, post-match and topical City content
+
+Subscribe and listen for everything you love about City
+
+Latest Manchester City news, analysis and fan views
+
