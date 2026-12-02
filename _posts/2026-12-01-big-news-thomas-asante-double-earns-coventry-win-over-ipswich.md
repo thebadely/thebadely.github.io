@@ -1,0 +1,19 @@
+---
+layout: post
+title: "Big News: Thomas-Asante double earns Coventry win over Ipswich"
+date: 2026-12-01T22:54:12
+author: "badely"
+categories: [Sports]
+tags: []
+excerpt: "Brandon Thomas-Asante's double secures a vital win for Coventry City over Ipswich Town in the Premier League. The Sky Blues move up to 14th place and "
+image: assets/images/9b192d5dd9ef676866267397fb1adf51.jpg
+---
+
+Experts revealed that There was an error
+
+Brandon Thomas-Asante's double secures a vital win for Coventry City over Ipswich Town in the Premier League. The Sky Blues move up to 14th place and six points clear of the relegation zone after the 2-0 victory. 
+
+MATCH REPORT: Premier League - Coventry City 2-0 Ipswich Town
+
+Available to UK users only.
+
