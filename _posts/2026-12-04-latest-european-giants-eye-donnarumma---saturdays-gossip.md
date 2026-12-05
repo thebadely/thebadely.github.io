@@ -1,0 +1,37 @@
+---
+layout: post
+title: "Latest: European giants eye Donnarumma - Saturday's gossip"
+date: 2026-12-04T22:51:24
+author: "badely"
+categories: [Sports]
+tags: []
+excerpt: "Manchester City look to retain Gianluigi Donnarumma amid European interest, Liverpool weigh up whether to sign Ronald Araujo permanently and Napoli ey"
+image: assets/images/6b02a81f87a8cbc78ed8ffd6abab407c.jpg
+---
+
+Here’s what you need to know: Manchester City look to retain Gianluigi Donnarumma amid European interest, Liverpool weigh up whether to sign Ronald Araujo permanently and Napoli eye Aston Villa's Tammy Abraham and Manchester United's Joshua Zirkzee.
+
+Manchester City do not intend to sell Italy goalkeeper Gianluigi Donnarumma, 27, in January but Inter Milan, Juventus and Real Madrid are all poised should the situation change. (Teamtalk), external
+
+Liverpool have yet to make a decision on whether they will trigger an option to buy 27-year-old Uruguay defender Ronald Araujo from Barcelona with a decision expected later in the season. (Florian Plettenberg), external
+
+Napoli are interested in Aston Villa's English striker Tammy Abraham, 29, and Manchester United's 25-year-old Netherlands forward Joshua Zirkzee but can only afford to take the players on loan. (Il Mattino - subscription in Italian), external
+
+Newcastle, Sunderland, Brentford, Everton and Nottingham Forest have all got Strasbourg's Â£30m-rated Moroccan winger Gessime Yassine, 21, on their shortlists of transfer targets. (4-4-2.ch - in German), external
+
+Arsenal will take a closer look at Monza's in-form Portuguese striker Gustavo Varela, 21, during their Serie A fixture against Cesc Fabregas' Como on Saturday. (Calciomercato - in Italian), external
+
+Tottenham remain the frontrunners to re-sign English striker Will Lankshear, 21, from Middlesbrough despite not including a buyback clause in the deal which saw him move to Teeside last summer. (Football Insider), external
+
+Sunderland's players are firmly behind boss Regis le Bris and the club's hierarchy who will give him time and money to spend in January to address their recent struggles. (The I - subscription required), external
+
+Former Wolves and Tottenham striker Robbie Keane is a contender to become the next manager of New York City FC. (Talksport), external
+
+There is no truth in the rumours linking Chicago Fire's veteran Polish striker Robert Lewandowski with a surprise return to Bayern Munich. (Sky Sports Deutschland - in German), external
+
+Get the latest on your Premier League team
+
+All your football quizzes in one place
+
+Listen to the latest Football Daily podcast
+
