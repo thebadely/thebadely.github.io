@@ -1,0 +1,47 @@
+---
+layout: post
+title: "Update: Two British men freed after 18 years in Dubai prison"
+date: 2026-12-06T11:04:08
+author: "badely"
+categories: [Business]
+tags: []
+excerpt: "Ryan Cornelius and Charles Ridley completed their 10-year prison sentences in 2018, but UAE authorities extended their detention."
+image: assets/images/e5e2c504b50f3093f5f16ce139f3b730.jpg
+---
+
+Here’s what you need to know: Ryan Cornelius (centre) with his brother-in-law Chris Pagett (left) and Diane Pagett and the Global Magnitsky Justice Campaign's Jonas Helyar (right) Piya Garg at London Heathrow Airport on Saturday
+
+Two British men detained in the United Arab Emirates for the past 18 years have been released from prison and returned to London after intervention from the UK government.
+
+Property developer Ryan Cornelius, 72, was arrested at Dubai airport in 2008. His business partner Charles Ridley was detained the same year.
+
+In 2011 the pair were convicted, along with two bank employees, of fraud over a $501m (Â£372m) loan from Dubai Islamic Bank to fund a property development, and were jailed for 10 years.
+
+Shortly before they were due to be freed in 2018, a Dubai court extended their detention by 20 years unless a $430m debt to the bank was repaid. 
+
+Ryan Cornelius with his wife Heather
+
+UAE officials have previously said Cornelius obtained the loan by bribing bank staff and was sentenced after a fair trial. 
+
+He has always disputed the allegations, and his family say the bank had already seized assets worth more than double the debt, during a long campaign for his freedom.
+
+In 2022 the UN Working Group on Arbitrary Detention found Cornelius and Ridley were being held arbitrarily, noting the extension had been imposed at a closed hearing without a lawyer present. The UAE did not respond to the UN.
+
+The Global Magnitsky Justice Campaign credited personal interventions from Foreign Secretary Ed Miliband and special envoy Alistair Burt for the breakthrough that led to the pair's release. 
+
+In a social media post, Miliband said he was pleased the men had returned to the UK and thanked their families who "did not give up hope".
+
+Cornelius landed at Heathrow on Saturday evening and was reunited with his family,   said Sir Bill Browder, head of the Magnitsky campaign.
+
+Sir Bill said Cornelius's case was a "disgraceful miscarriage of justice" and that the UAE had "deprived him and his family of nearly two decades together".
+
+He added: "Ryan is finally free and will be able to spend Christmas with his family for the first time in 18 years."
+
+A Foreign, Commonwealth and Development Office spokesperson said: "We are pleased that Ryan Cornelius and Charles Ridley have today returned to the UK, as stated by their families.
+
+"The Foreign Secretary has personally prioritised this case and worked closely with the UK envoy for complex consular detentions, Alistair Burt."
+
+Government must do more to help detained Brits in UAE, advocacy group says
+
+Man tortured in Dubai detention â human rights group
+

@@ -1,0 +1,23 @@
+---
+layout: post
+title: "Breaking: One year on from Bondi Beach shooting, Australia remembers"
+date: 2026-12-06T13:04:25
+author: "badely"
+categories: [News]
+tags: []
+excerpt: "Thousands of people gathered at Bondi Beach in Sydney during the Jewish festival of Hanukkah."
+image: assets/images/ec8d049b21886d0a8de0731a87f35ecd.jpg
+---
+
+Let's dive into the details: This video can not be played
+
+Thousands of people have gathered at Bondi Beach in Sydney for the Jewish festival of Hanukkah, just days before first anniversary of the deadly shooting there.
+
+The event on Sunday, called We Are One - From Darkness to Light, aimed to bring together the community to honour the victims and "stand united and resilient with Jewish pride".
+
+The attack on 14 December 2025, which was Australia's worst mass shooting in almost three decades, killed 15 people, including a 10-year-old girl. A 16th person died from her injuries last month.
+
+Organisers said they hoped the festival would be the largest Jewish event in Australian history.
+
+More on this story.
+
