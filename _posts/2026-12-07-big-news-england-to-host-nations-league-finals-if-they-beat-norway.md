@@ -1,0 +1,43 @@
+---
+layout: post
+title: "Big News: England to host Nations League finals if they beat Norway"
+date: 2026-12-07T14:26:13
+author: "badely"
+categories: [Sports]
+tags: []
+excerpt: "England will host next summer's Nations League finals - but only if the Three Lions beat Norway in their quarter-final in March."
+image: assets/images/c7fba840673c7f90c8b9edecea02562f.jpg
+---
+
+Here’s what you need to know: The semi-finals of every Nations League have featured the host of the finals
+
+England has been chosen as host for next summer's Nations League finals - but only if the Three Lions beat Norway in their two-legged quarter-final in March.
+
+Everton's Hill Dickinson Stadium and Manchester United's Old Trafford have been selected as host stadiums for the finals, due to take place 9-13 June.
+
+Should England fail to qualify, then the winner of the quarter-final between France and Spain will host the final four games instead.
+
+The semi-final, final and bronze medal match of the competition have been held in one country since the inaugural event in 2019.
+
+Having been seeded in the draw, England will play Norway in their quarter-final, the same opponents they defeated in the last eight at this year's World Cup.
+
+Should they progress from that two-legged tie they will face either Belgium or Germany in the semi-finals, while the victors of a Netherlands and Portugal tie will play France or Spain.
+
+Since the tournament began in 2019, England have never held the finals, with Portugal, Italy, the Netherlands and Germany the hosts to date.
+
+Portugal are the only team to have reached a final on home soil, winning the inaugural edition of the Nations League in Porto, with no other host passing the semi-finals.
+
+England lost to the Netherlands in the semi-finals that year, their only appearance in a Nations League finals, and went on to win the third-place play-off against Switzerland on penalties.
+
+The finals will provide the Football Association (FA) with an opportunity to host a mini-tournament before Euro 2028, which will be held in England, Scotland, Wales and the Republic of Ireland.
+
+Manchester City's Etihad Stadium, which will host matches at Euro 2028, could not be considered because Oasis are playing 11 dates throughout June, while Wembley is hosting two Sam Fender concerts that month.
+
+England to face Norway in Nations League quarter-finals; Wales to play Slovenia in play-offs
+
+England hold on to stun world champions Spain in thriller
+
+Listen to the latest Football Daily podcast
+
+Get football news sent straight to your phone
+
