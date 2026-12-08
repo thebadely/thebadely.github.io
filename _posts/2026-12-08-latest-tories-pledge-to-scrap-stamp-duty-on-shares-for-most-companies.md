@@ -1,0 +1,69 @@
+---
+layout: post
+title: "Latest: Tories pledge to scrap stamp duty on shares for most companies"
+date: 2026-12-08T12:40:14
+author: "badely"
+categories: [Business]
+tags: []
+excerpt: "The plan received backing from the London Stock Exchange but would not initially cover the biggest companies."
+image: assets/images/19a1a86e1b97023f2f9bb1b9b3b53c5a.jpg
+---
+
+Experts revealed that Stamp duty on the purchase of most company shares should be abolished, the Conservatives have said, in plans the party argue would boost investment in UK companies. 
+
+Unlike the United States, Germany and other financial centres, the UK charges a stamp duty tax of 0.5% on the value of every purchase of shares on the UK stock markets, raising Â£4.5bn for the Treasury last year. 
+
+The London Stock Exchange and other financial institutions welcomed the proposal.
+
+However, the plan would not initially apply to shares of the largest 100-UK listed companies, the FTSE 100, which accounts for more than 80% of the value of all share trading in the UK. 
+
+Opposition leader Kemi Badenoch and shadow chancellor Andrew Griffith said they would partly fund the Â£600m move by scrapping Labour's 'founders' relief' - a tax cut for founders and early investors of "high-growth, innovative UK companies". 
+
+A Labour spokesperson said: "The Red Tape Tories hammered small firms and choked economic growth while in government. 
+
+"Now they want to burden business further by scrapping support for British start-ups and entrepreneurs."
+
+The Conservatives argued that the founders' relief would only benefit 600 people a year. 
+
+Action urged to halt exodus of firms leaving UK
+
+'Stop throwing shade' - the woman trying to stop firms leaving the UK
+
+Catering giant to switch main share listing to US in further blow to UK
+
+Addressing an audience in central London, Badenoch said: "Our vision is for a new era of investment in UK businesses like we had in the 1980s.
+
+"One which benefits not just the customers, the employees, and the bosses of those businesses and millions of people across this country who have bought in too."
+
+Griffith said the UK had a good record on innovation arguing: "Britain is to intellectual property what the Gulf is to oil or the French are to cheese."
+
+However, he asked why the "best" British business felt they had to move abroad to get the investment to expand. 
+
+"It's not for lack of talent or ideas - it's because the channels that should carry British savings into British enterprise have all but silted up," he said.
+
+"The unintended consequence of bad regulation, stealth taxes, and risk aversion."
+
+He said the UK was an "outlier" by charging stamp duty tax on company shares, adding: "It makes the UK stock market and the prospect of listing in the UK less competitive."
+
+Following his speech, Griffith was asked if the change would be effective if it did not apply to the biggest companies.
+
+He said it was his "unambiguous" ambition to extend the tax cut to the FTSE 100 but only when he was sure the Treasury could afford to do so. 
+
+Last month, it was reported that the catering company Compass Group - set up during the Second World War - was planning to switch its primary stock market listing from the UK to the US.
+
+It follows other companies who have left the UK for the US including Arm Holdings, Just Eat, Deliveroo and Paddy Power's parent company Flutter. 
+
+Dame Julia Hogget, head of the London Stock Exchange, said stamp duty was a "pernicious tax" and taxing investors to buy UK companies, but not international companies, "hinders domestic investment".
+
+The Conservatives also said they would:
+
+Remove requirements on companies to disclose information about their records on the environment and improving diversity
+
+Make it easier for friends and family to invest in start-up businesses
+
+Cut the number of staff working at financial regulators such as the Financial Conduct Authority and Prudential Regulation Authority 
+
+Require at least 80% of the regulators' boards to have at least three or more years' senior experience in a financial services business
+
+Sign up for our Politics Essential newsletter to keep up with the inner workings of Westminster and beyond.
+
