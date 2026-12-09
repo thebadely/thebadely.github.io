@@ -1,0 +1,43 @@
+---
+layout: post
+title: "New: India to release bulk whisky held in trade tariff row"
+date: 2026-12-08T11:13:22
+author: "badely"
+categories: [Business]
+tags: []
+excerpt: "The row has centred over whether bulk whisky imports should be taxed at a higher rate than the levy on bottled whisky."
+image: assets/images/81db3f8528eea0511014b9f57d25060a.jpg
+---
+
+Experts revealed that India has asked its customs officials to provisionally release bulk imports of Scotch whisky held up in a tariff row following the UK and India trade agreement.
+
+Following the trade deal which took effect in July, India halved the levy on bottled Scotch to 75%, but it had kept it at the old rate of 150% for bulk consignments.
+
+For now the bulk shipments will be taxed at the lower rate, but drinks giants including Pernod Ricard and Diageo must pay the remaining duty if India prevails in the dispute.
+
+The change comes in a week where UK Chancellor John Healey is due to visit India after talks over the tariff row, which India has said is in both countries' interests to resolve.
+
+The UK government had called the issues with Scotch whisky imports "unacceptable for UK businesses".
+
+India is the world's biggest whisky market, and the UK-India trade deal, was heralded as cutting Scotch tariffs in India in half, helping to open up that vast market for UK producers.
+
+However, a dispute has broken out over whether bulk Scotch should be classified as a spirit, as importers have declared, or as an alcoholic concentrate, which carries the  higher tariff.
+
+India has been taxing bulk whisky imports at 150%, which when a local tax is added gives an effective rate of 162.5%.
+
+These bulk shipments are often blended with domestic whisky to supply the local market.
+
+What the India tariffs deal means for Scotch whisky 
+
+UK and India agree trade deal after three years of talks
+
+Importers had been having to give the Indian authorities hefty bank guarantees or other financial securities to get their consignments released. 
+
+Pernod Ricard had accused the Indian government of breaching the trade agreement with the UK, previously arguing in court that New Delhi had been imposing "onerous" financial terms to release its bulk Scotch shipments.
+
+However, one trade expert said the UK authorities had "maybe dropped the ball slightly on this one".
+
+Trade analysts had been "well aware"  that the UK "needed to nail down" that bulk consignments neede to be taxed the same as bottled imports to India, David Henig, director of the UK trade policy project at the European Centre for International Political Economy, told the BBC's Today programme.
+
+Despite the dispute, the UK "probably had the better side of this argument, they probably succeeded," Henig said.
+
