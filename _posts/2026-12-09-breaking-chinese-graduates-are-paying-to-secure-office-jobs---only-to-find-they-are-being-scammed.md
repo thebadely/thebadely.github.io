@@ -1,0 +1,187 @@
+---
+layout: post
+title: "Breaking: Chinese graduates are paying to secure office jobs - only to find they are being scammed"
+date: 2026-12-09T23:05:22
+author: "badely"
+categories: [Business]
+tags: []
+excerpt: "Chinese graduates have lost tens of millions of dollars to recruitment rackets, a BBC investigation finds."
+image: assets/images/36f0fdf8e119dfe3b35d6fbc18bb1d19.jpg
+---
+
+Here’s what you need to know: Xiao Shai's parents paid a recruiter after he was unable to get a job
+
+On a drizzly morning in May 2025, 24-year-old Xiao Shai* hopped on to his rusty bike and made his way through Tianjin, past low-rise apartment blocks, convenience stores and the smell of fresh, steamed buns, before the streets widened into sleek avenues along the Haihe River.
+
+His destination: a gleaming skyscraper in the business hub. His new employer, China Food Commodities, occupied the entire 39th floor.
+
+A nervous Xiao Shai walked past a wall of green ivy to find a sweeping view of the city he had cycled through. "I was given a brief introduction, then left to figure things out for myself."
+
+It felt like a dream job, in thriving Tianjin no less. But it came at a hefty price: his parents paid a "high-end" recruitment agent 230,000 Chinese yuan, or $34,000 (Â£26,000).
+
+His parents believed they were securing his future, after Xiao Shai had failed at landing a job. But they were entering murky territory, where recruiters were selling jobs at state-owned companies. If recruiters paid these companies in exchange for jobs, that would be illegal. But they usually present these services as a way of using personal connections to find jobs. 
+
+To families, it can look like paying someone to open a door. Xiao Shai saw it as a "shortcut". Neither are uncommon choices in China's cut-throat economy.
+
+Our year-long investigation found that Xiao Shai is among thousands of Chinese graduates who lost tens of millions of dollars to such recruitment rackets.
+
+This video can not be played
+
+Watch: Recruiter tells undercover reporter she has lasted decades in the business without going to prison
+
+In a secretly recorded meeting with undercover reporters, a recruiter working on behalf of China Food Commodities revealed that she paid the company's bosses to secure positions for clients, which is bribery under Chinese law. The company did not respond to our questions.
+
+Xiao Shai said a different agent told him he would earn $1,000 (Â£770) a month, almost double the average starting salary in Tianjin. Because his employer was registered as a state-owned enterprise, which also includes a range of private firms with government investment or backing, he saw it as a stable, respectable job.
+
+But his dream began to crack on his first pay day, when he realised he would be taking home $450 a month, less than half of what he had been expecting. 
+
+But it got worse, he said. "Managers constantly found excuses to dock our wages. If you were sick or took a day off, that's $150 gone. An untucked shirt is a $15 fine. You were fined for not wearing a belt."
+
+Stuck in a tiny, run-down flat â which was all he could afford â Xiao Shai grew more miserable and angrier: "Every morning, I was waking up with this hatred towards my employers."
+
+Xiao Shai could only afford to live in this small apartment
+
+Believing he had been misled, he decided to recover his money. 
+
+It would be the start of a long fight as he took on the company and the agents he believed were responsible for his predicament, sometimes secretly recording his conversations with them. By the time the BBC approached him, he had begun sharing his story online in sheer frustration.
+
+A growing number of people have been sharing similar stories online, alleging they were cheated. Because they paid for these jobs, many say police treat their complaints as civil disputes or dismiss them altogether.
+
+Chinese authorities have repeatedly warned graduates, saying they would never need to pay to work at legitimate state-owned companies. In October, five different authorities asked people to "firmly reject anyone asking for large sums of money in exchange for a job or internship".
+
+Still, advertisements selling these jobs continue to flood social media, targeting anxious parents: a slowing economy and increasing automation are making it harder to absorb the nearly 12 million or so graduates who enter the Chinese market every year.
+
+"It's your fault if your children can't get into a state-owned enterprise," the ads tell families. "A state job salary is worth twice the private sector's pay."
+
+Xiao Shai's mother answered one of these adverts.
+
+There is intense competition for a secure career in the public sector in China, which faces high youth unemployment
+
+By January 2025, Xiao Shai had spent three years trying to find a job. He sat the gruelling guokao - China's national civil service exam - three times.
+
+Competition is fierce for government jobs, whose security the Chinese liken to an unbreakable "iron rice bowl". Some 3.7 million people registered for the guokao this year. In Tianjin, Xiao Shai was up against 1,000 candidates - only the top three in the written exam qualify for an interview. He qualified twice. He failed the interview both times.
+
+Finding a job in the private sector was no easier. Many of his friends worked "996" - 9am to 9pm, six days a week - for about $600 a month. "Even manual work would pay better," he said.
+
+Out of options, the family turned to a recruitment agent.
+
+Adverts like this fill worried parents' social media feeds, promising to help graduates find state jobs for a fee
+
+They met 30-something Zhang Yuewei at his office in a crumbling building on the outskirts of Tianjin. In a thick northern Chinese accent, he explained how the deal would work, Xiao Shai recalled. 
+
+A large portion of the $34,000 in fees would go to a "senior agent" with "strong connections" inside the company. If Xiao Shai failed to get the job, he would get a full refund.
+
+Xiao Shai and his parents said Zhang led them to believe he would earn about $18,000 a year, including an annual bonus. In his chat with Xiao Shai, which the BBC has seen, Zhang told him people who had joined a few months earlier were earning up to $1,200 a month.
+
+To pay Zhang, Xiao Shai's parents, who run a small shop selling curtains, put up a year's worth of shop rent, dipped into his grandparents' retirement savings and borrowed $15,000.
+
+12 Million of Us: Young and Job Hunting in China
+
+BBC Eye follows two graduates navigating Chinaâs brutal job market while an undercover  investigation uncovers a scam network selling âguaranteedâ state jobs.
+
+Viewers outside the UK can watch the full documentary - 12 Million of Us: Young and Job Hunting in China - on YouTube., external
+
+Within two weeks, Xiao Shai passed "a box-ticking interview" and started an administrative role at China Food Commodities. Founded in 2024, the firm trades in agricultural products.
+
+He said he was quickly moved into a sales job, where he spent his day cold-messaging small businesses to pitch "supply-chain matchmaking", or bringing them into large-scale supply chains to boost sales, according to the company's videos online.
+
+Xiao Shai claimed they made few deals while he was there. Nevertheless, he said he threw himself into the job and the company used documents he put together to train new employees. When the BBC asked China Food Commodities for more information on his role, we received no response.
+
+Tianjin, home to around 14 million people, is a major industrial hub and lies 120km (75 miles) from Beijing
+
+Outside work, Xiao Shai was struggling. 
+
+The flat he was renting nearby cost him half his salary. The cheapest takeaway was a luxury. He had become good at bargaining, often asking grocers to knock a little off the bill. 
+
+He had no money left for anything else. He stopped buying the Gundam robot models which had packed his shelves ever since he started collecting them as a kid.
+
+He hadn't confided in his parents because he blamed himself for failing to get through the civil service exam. Quitting was only an option if he could get their money back.
+
+"I deserved to suffer. Every night, the whole thing replayed in my head. I could barely sleep."
+
+Xiao Shai's former employer China Food Commodities is located in this complex in Tianjin's business hub
+
+On a September afternoon in 2025, Xiao Shai found himself sitting across from Zhang again. He had slipped his phone into a tote bag to secretly record the meeting.â¯He had planned the confrontation that morning with his mum, their Chihuahuas yapping at their feet.
+
+In the recording, Zhang explained that as a "middleman" he was only paid $1,500. The rest went to a "senior" agent. 
+
+Confronted with the chat history, he snapped: "Don't pull this on me. That $1,000 take-home pay was for people who joined before you. I never said you'd be getting the same."
+
+When Xiao Shai threatened to go public, Zhang laughed: "You'll destroy yourself." In response to the BBC's questions, Zhang said that he reported us to the authorities.
+
+Meanwhile, an undeterred Xiao Shai was slipping away during lunch breaks at work to call a whistleblower hotline to report Zhang. At home, he wrote to the mayor's office and began documenting his experience online.
+
+Xiao Shai started posting about his experience on social media to warn others
+
+By then, he said most of his colleagues had told him they too had paid for their jobs. One name kept coming up in their conversations: Long Juan, the senior agent Zhang had mentioned.
+
+Soon after, Xiao Shai and his colleagues were told the company was scrapping the monthly bonus worth $150. "We won't stand in the way if you can't accept this," the manager said in a secret audio recording made by Xiao Shai. 
+
+The next day, after rejecting the deal, Xiao Shai said he was fired. The company did not respond to our questions.
+
+Xiao Shai sold his bike for $1.50 to a scrap dealer, packed his belongings into his father's car and moved back in with his parents.
+
+"We only fell for it because we thought it would give him a better future â a good job, settling down, getting marriedâ¦" his father said, as he drove them home.
+
+Xiao Shai was quiet for the whole journey.
+
+"Can $34,000 get you an 'iron rice bowl' at a state-owned enterprise? Of course not. It's a scam.  I'll tell you all about it."
+
+Starting in December 2025, Xiao Shai set out to document what had happened to him in a series of animated vlogs.
+
+For weeks, then months, he'd tried every official route to get his money back but, he said, none worked. So he went public.
+
+His story resonated online with despondent young people. Some were so angry on his behalf they posted sarcastic comments on the agent's social media account: "I have 230k, can you get me a state-owned enterprise job?" Moved by the support, Xiao Shai was determined to keep fighting.
+
+Recruiter Long Juan often appears on local TV and radio as an expert on "youth success" 
+
+As the videos racked up tens of thousands of views, China Food Commodities continued to recruit and Long Juan kept advertising jobs at the firm. 
+
+The 42-year-old, who claims to be a graduate of an elite Chinese university, regularly hosts or appears as a guest on local TV and radio as an expert on "youth success".
+
+She met an undercover reporter posing as a wealthy relative seeking a job for her niece and took them to see the building where Xiao Shai worked. "They like to show off," she said, pointing to the firm's big name plate.
+
+When undercover reporters approached her posing as scammers with access to graduates, she claimed to be the sole recruiter for China Food Commodities, with a "rock-solid" connection. She said she could find jobs at the firm for 20 to 30 graduates a year.
+
+Most of what she charged went to "a team of bosses", while she kept about a tenth of the fees, she told them over lunch in an expensive restaurant in Tianjin.
+
+"I've lasted in the business for more than a decade without going to prison. The big shots think I'm a total genius," she said, laughing.
+
+It was hard for her clients to accuse her of "fraud" because, "I paid someone money to get you a job. Plenty kick up a fuss after starting work. Let them. They can't win and they give up."
+
+"She should go to hell," Xiao Shai said when we showed him the footage of Long Juan. "She hasn't just messed up my life. She'll go on to mess up others' lives too."
+
+When the BBC put our evidence to Long Juan, she said she didn't recognise the allegations and reserves the right to sue if the investigation is inaccurate or causes financial or reputational damage to her and her company.
+
+After making hundreds of applications, Xiao Shai now has a new job at a factory near his home
+
+"It's over 300 days since I was scammed. I'm in such a bad mood. I don't want to count the days,'' a deflated Xiao Shai said in a vlog he sent the BBC in March.
+
+"So much pressure," he muttered, before heading for yet another job interview.
+
+In the months before, the family had a brief window of hope when a civil court accepted their case against the agent Zhang and ordered 80% of his assets to be frozen.
+
+On Xiao Shai's 25th birthday, the court ordered his case to be sent to the police and recommended a criminal investigation. If Zhang was convicted, their lawyer said, the family could recover their money and receive compensation. 
+
+Xiao Shai's mother broke into tears because she had felt guilty for being the one who answered the adverts.
+
+They celebrated his birthday over a table of his favourite dishes: roast chicken, shredded pork stir fry, Chinese sausages. His father knocked back shots of a local spirit, singing happy birthday and helping his son blow out candles. "It's rare to see them genuinely smile," Xiao Shai said as he made a birthday wish.
+
+By June, their hope had soured. 
+
+Xiao Shai was sued for defamation by China Food Commodities and took down his vlogs as a condition for settling. He had not got the money back yet. The police had concluded it was not a case of fraud and refused to set up a criminal investigation. Zhang's accounts were released. The family have appealed to the public prosecutor, who said the case was under review.
+
+"I was looking for shortcuts but ended up taking a big detour," Xiao Shai told the BBC in June. After applying for hundreds of jobs, he had found one at a factory near home.
+
+He gets two days off a week, a luxury compared with some of his overworked friends. He earns $650 a month, which could rise to $850. His parents are now keen to find him a girlfriend through a matchmaker.
+
+The past year taught him something valuable, he said: to "stop chasing 'stability'."
+
+"I'll keep my feet on the ground and embrace being an ordinary person."
+
+*We are not using Xiao Shai's real name.
+
+'I've had 100 operations and will never stop' - inside China's cosmetic surgery boom
+
+China is hosting the world's leaders in its AI wonderland. Here's what they won't see
+

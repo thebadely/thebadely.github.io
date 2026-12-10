@@ -1,0 +1,83 @@
+---
+layout: post
+title: "Update: UK government drops JCB from event after claims it sold diggers to Russia"
+date: 2026-12-10T10:26:20
+author: "badely"
+categories: [Business]
+tags: []
+excerpt: "The company said it opposes Russia's war in Ukraine and has acted within 'the letter and the spirit of the law'."
+image: assets/images/ec7a9f63aaa2025efdb15012e1d50e86.jpg
+---
+
+Experts revealed that JCB has been dropped from a planned event to launch new defence contracts following allegations about the firm's machinery being used by Russia for its war against Ukraine, No 10 has said.
+
+Defence Secretary Wes Streeting had been due to announce a Â£4m contract with JCB to develop autonomous vehicles but this now looks likely to have been put on hold while the government investigates the allegations.
+
+It follows a Channel 4 News report, external claiming Russia has received Â£200m worth of JCB equipment since sanctions were imposed after the 2022 invasion.
+
+JCB said: "We take these issues extremely seriously and utterly reject any suggestion that we have not obeyed both the letter and the spirit of the law."
+
+The company said later it was considering "the right legal response" to the reports.
+
+The prime minister's spokeswoman told reporters: "We were appalled to see the Channel 4 report last night on JCB machines and parts being used by Russia as part of its illegal and barbaric invasion of Ukraine."
+
+She added: "It is clear that JCB have serious questions to answer.
+
+"We have been clear about our expectations of UK exporters and the sanctions due diligence that they must conduct on those they do business with.
+
+"And make no mistake: where there is evidence of wrongdoing, we won't hesitate to take action."
+
+Asked about the planned event with Streeting on Thursday, the PM's spokeswoman said JCB would "no longer be taking part while we seek further details".
+
+Channel 4's report, which was based on leaked customs data, said more than 2,000 JCB construction vehicles, as well as 15,000 shipments of parts, have been supplied to Russia since sanctions were imposed after its full-scale invasion of Ukraine in 2022.
+
+The report added that JCB machines have been used to build a weapons factory, dig trenches, clear the rubble of destroyed Ukrainian settlements and clear up after mass killings.
+
+A Ministry of Defence spokesperson said: "The UK stands firmly with Ukraine against Russia's illegal invasion, and the allegations concerning JCB are extremely serious. 
+
+"The government has been clear to UK exporters about the sanctions imposed on Russia and the due diligence they must conduct on nations they do business with.
+
+"In light of these reports, and while investigations into these reports take place, JCB will no longer play a role in the defence secretary's engagement tomorrow."
+
+Responding to the report, a JCB spokesperson said: "JCB stands resolutely with Ukraine. We have done so since the very beginning of the Russian invasion which we unequivocally condemn.
+
+"We supply equipment to Ukraine as part of its efforts to resist Russian attacks and attempts to rebuild its infrastructure."
+
+The company said it has fully complied with its own policies banning trade with Russia and all UK sanctions. It added that it has been in regular contact with the UK's sanctions watchdog "to ensure that we remain compliant at all times".
+
+"We will continue to work with the UK government to ensure the sanctions regime is as robust as it can possibly be and of course continue to enforce our own compliance and due diligence protocols," the spokesman said.
+
+JCB later dismissed the claims made by Channel 4 as "very serious, false allegations", adding it was considering legal action.
+
+"There were significant and damaging errors in their broadcast which was salacious and highly misleading," JCB said.
+
+"We are considering with our lawyers the right legal response to Channel 4 and we are preparing a complaint to its regulator Ofcom."
+
+Channel 4 said it stood by its public interest journalism.
+
+"The investigation underwent extensive editorial and legal scrutiny prior to broadcast and the findings are now being examined by two parliamentary committees," a Channel 4 News spokesperson said. "We would encourage people to watch the investigation in full."
+
+JCB is owned by billionaire Lord Bamford, who has donated millions to the Conservative Party and has more recently donated to Reform UK. 
+
+Lib Dem Foreign Affairs spokesperson Calum Miller said: "Neither party can claim to stand up to Russian aggression if their party coffers are lined with cash linked to this scandal. 
+
+"If the Conservatives and Reform UK have any shame, they will freeze these donations immediately and commit to handing every penny back from sanctions-busting sources."
+
+Conservative leader Kemi Badenoch said she could not comment on what Channel 4 had seen but added that JCB had "sent out a very strong rebuttal".
+
+"We don't know how these vehicles got there, they might have been stolen," she added.
+
+Asked whether the Conservatives would return their donations, she said: "JCB pays a lot of tax. We need that money.
+
+"I don't think the Treasury is sending that money back."
+
+Reform has been approached for comment.
+
+JCB's chief executive Graeme Macdonald has, meanwhile, been called before a committee of MPs over the allegations.
+
+Business Committee chair Liam Byrne said the public "will rightly be outraged at the suggestion that a British company has contributed, knowingly or unknowingly, to Vladimir Putin's atrocities".
+
+The Labour MP added: "These JCB products have reportedly materially contributed to the illegal Russian war in Ukraine, including being used directly by the Russian military."
+
+The committee has asked trade minister Lord Sarwar and the Office of Trade Sanctions Implementation to appear on the same day in January.
+

@@ -1,0 +1,51 @@
+---
+layout: post
+title: "Latest: Third of adults struggle financially, survey says"
+date: 2026-12-09T15:52:06
+author: "badely"
+categories: [Business]
+tags: []
+excerpt: "A survey says 31% of adults reported financial difficulties, a similar proportion to 2025 (30%)."
+image: assets/images/d128509177ef20cf83f1094bfdb1fdfe.jpg
+---
+
+Let's dive into the details: More than 70% of single households said they found it difficult to cope financially, a survey suggests
+
+Almost a third of adults in Jersey say their household is finding it difficult to cope financially, while more than half have experienced loneliness in the past month, a new survey has suggested.
+
+The 2026 Jersey Opinions and Lifestyle Survey, external, published by Statistics Jersey, suggested 31% of adults reported financial difficulties, a similar proportion to 2025 (30%). 
+
+Among single-parent households, 71% said they found it difficult to cope financially, while more than half of adults living in social rental housing said the same.
+
+Almost a third of adults reported their household could not afford an unexpected but necessary expense of Â£1,500.
+
+Among those living in social rental properties, the proportion rose to 70%.
+
+Adults whose households found it easy to cope financially recorded an average life satisfaction score of 7.9 out of 10, compared with 5.6 among those who found it difficult. Anxiety levels were also higher among people struggling financially.
+
+More news stories for Jersey
+
+Listen to the latest news for Jersey
+
+In terms of loneliness, more than half (55%) of adults said they had felt lonely at least some of the time during the previous four weeks. 
+
+Young adults were particularly affected, with 70% of those aged 16 to 34 reporting some degree of loneliness, compared with 45% of people aged 65 or older.
+
+The survey found 36% of adults reported having a longstanding physical or mental health condition or illness, up from 26% in 2017. About two-thirds (65%) of those with a longstanding condition said it limited their day-to-day activities at least a little.
+
+Despite these challenges, satisfaction with local communities remained high. Overall, 92% of adults said they were satisfied with their neighbourhood, including 51% who said they were very satisfied.
+
+The survey, based on about 1,400 responses collected between June and August 2026, also found growing awareness of artificial intelligence (AI). 
+
+Nearly half (45%) of adults said they could explain AI in detail, rising to 64% among those aged 16 to 34. Statistics Jersey said the results were weighted to reflect the island's population and should be treated as estimates of adults' experiences.
+
+Follow BBC Jersey on X, external, Facebook, external and Instagram, external. Send your story ideas to channel.islands@bbc.co.uk, external.
+
+Islanders' lifestyle views could help shape future
+
+Opinions and lifestyle survey launched in Jersey
+
+Change to frequency of lifestyle survey criticised
+
+Government of Jersey
+

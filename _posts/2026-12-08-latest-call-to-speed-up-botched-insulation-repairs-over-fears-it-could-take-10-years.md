@@ -1,0 +1,67 @@
+---
+layout: post
+title: "Latest: Call to speed up botched insulation repairs over fears it could take 10 years"
+date: 2026-12-08T15:47:05
+author: "badely"
+categories: [Business]
+tags: []
+excerpt: "Just 2,227 properties have had repair works completed since the government launched a remediation programme last year."
+image: assets/images/f7dbc25a672a9b9b2ad344e5e23f2992.jpg
+---
+
+Experts revealed that Clumps of dry rot fungus growing under the floor of a Luton home after external wall insulation was botched.
+
+Calls have been made to speed up repairs on thousands of homes that were fitted with botched wall insulation through a government scheme, with fears remediation works could take up to a decade to complete.
+
+The government said in November last year it would inspect the external wall insulation on 24,615 homes within 15 months, but a year on, figures show just 11,141 have been audited.
+
+Out of those assessed, 83% were found to have "major faults" and an additional 10% were deem to pose "immediate health and safety risks". Just 2,227 properties have had repair works completed.
+
+The government said it was overhauling "a broken system" it had inherited.
+
+The figures suggest that it could take as long as 10 years for remediation works to be completed.
+
+"This government has failed to fix tens of thousands of homes seriously damaged by this government home insulation fiasco," said Jonathan Bean, of the charity Fuel Poverty Action.
+
+"At the current rate of repair, it could take 10 years for all the homes with major issues or worse to be fixed."
+
+The slow progress has led the chair of the Public Accounts Committee, Sir Geoffrey Clifton-Brown, to raise concerns with the Department for Energy Security and Net Zero (DESNZ), which is in charge of the remediation works.
+
+He called on the government to ''accelerate repairs, ensure installers have the capacity and resources to complete the work, and prioritise homes presenting the greatest health and safety risks".
+
+A spokesperson for DESNZ said the government had "inherited a broken system, so we are overhauling it to ban rogue installers that don't meet scheme standards". 
+
+The department said it was continuing "to learn the lessons" from the repairs that have been carried out so far which would allow quicker fixes.
+
+30,000 homes fitted with botched insulation under government schemes, ministers admit
+
+'Mould, damp and decay': Homes excluded from insulation scandal help
+
+Our son can't come home for Christmas after insulation mould took over
+
+The BBC revealed two years ago that botched insulation was leading to damp, mould and dry rot in people's homes as a result of poor quality work, causing health risks to some.
+
+Last year, the government ordered an audit be carried out of tens of thousands of properties insulated under the GBIS and ECO4 schemes. Since 2022, more than 33,000 properties have been fitted with external or internal wall insulation under the two schemes. The ECO4 scheme is set to close at the end of this year.
+
+They both cost billions of pounds and were funded via a so-called green levy on the energy bills of households.
+
+An investigation by the National Audit Office found the insulation failures were as a result of ''weak government oversight'' and an ''overly complex consumer protection system'. 
+
+Kasam from Luton had external wall insulation fitted to his home in 2023. A survey found that air vents were blocked when the insulation was fitted and this was a contributing factor in dry rot taking hold beneath the floor. 
+
+He told the BBC that the situation was incredibly stressful and that the property now had structural problems.
+
+''I have small children and I'm worried about their health. We cannot use our front door because the floor is so unstable we are worried it could collapse," he added.
+
+He has been warned that treating the fungus alone could cost more than Â£20,000.
+
+But the government said that "no household should have to pay to put the issues right and TrustMark is working to support those affected to ensure this is the case".
+
+The government's "find and fix" scheme is being carried out by the organisation TrustMark. 
+
+TrustMark said it remained "totally committed to ensuring strong consumer protection for all types of home improvements''
+
+It added it was ''continuing to work with government, our Scheme Providers, Registered Businesses and where appropriate, guarantee providers", to get the insulation problems fixed.
+
+''These examples of poor-quality workmanship are completely unacceptable and underline the need for change and reform to the current system, enabling stronger oversight by TrustMark on businesses and strengthening of consumer protection."
+
