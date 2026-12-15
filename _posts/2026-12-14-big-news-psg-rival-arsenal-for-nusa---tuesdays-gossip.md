@@ -1,0 +1,49 @@
+---
+layout: post
+title: "Big News: PSG rival Arsenal for Nusa - Tuesday's gossip"
+date: 2026-12-14T23:25:21
+author: "badely"
+categories: [Sports]
+tags: []
+excerpt: "Arsenal will face competition from Paris St-Germain for RB Leipzig's Antonio Nusa, while Victor Osimhen is keen to join Manchester United."
+image: assets/images/958414a349b3231d1ffc9f950f9aba73.jpg
+---
+
+Let's dive into the details: Daily Star back page
+
+Daily Telegraph back page
+
+The Mirror back page
+
+The Times back page
+
+1 of 4
+
+Arsenal will face competition from Paris St-Germain for Antonio Nusa, Manchester United are unlikely to be able to sign Victor Osimhen in January, while Inter Milan are open to selling John Stones. 
+
+Arsenal have been dealt a blow in their pursuit of RB Leipzig and Norway winger Antonio Nusa as Paris St-Germain have joined the race to sign the 21-year-old in January. (Standard), external
+
+The Gunners are keeping close tabs on England and Al-Hilal striker Ollie Watkins, 30. (Football Insider), external
+
+Galatasaray and Nigeria striker Victor Osimhen, 27, is keen to join Manchester United, however the Premier League club are unlikely to be able to afford a deal in January. (Teamtalk), external
+
+Manchester United are one of several Premier League clubs monitoring Viktoria Plzen's Bosnia and Herzegovina full-back Amar Memic, 25. Everton are among the other clubs interested. (Mirror), external
+
+Inter Milan are willing to let England defender John Stones leave in January and the Italian side are offering the 32-year-old to Premier League clubs before the upcoming transfer window. (Sky Sports), external
+
+Chelsea, Arsenal and Leeds are among a number of Premier League clubs who are monitoring Oxford United's 18-year-old English forward Mo Missanga. (Telegraph - subscription required), external
+
+Arsenal are also interested in Villarreal and United States defender Alex Freeman, 22. (Teamtalk), external
+
+Aston Villa are considering a move for Coventry City's 30-year-old Japan winger Tatsuhiro Sakamoto in January. (Football Insider), external
+
+Manchester United have still not extended Argentina centre-back Lisandro Martinez's contract, fuelling the possibility of the 28-year-old's departure next month. (Sun), external
+
+Manchester United are also keeping tabs on AC Milan and Switzerland midfielder Ardon Jashari, with the 24-year-old open to a January move away from the San Siro. (Gazetta dello Sport - in Italian), external
+
+Get the latest on your Premier League team
+
+All your football quizzes in one place
+
+How Man Utd defence has got worse - and a dilemma for January
+
