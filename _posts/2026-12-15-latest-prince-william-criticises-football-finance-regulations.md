@@ -1,0 +1,55 @@
+---
+layout: post
+title: "Latest: Prince William criticises football finance regulations"
+date: 2026-12-15T20:35:36
+author: "badely"
+categories: [Sports]
+tags: []
+excerpt: "The Prince of Wales criticises football's financial regulations, saying they are 'not fit for purpose' for all clubs."
+image: assets/images/c045a0eaf7f77b6622f03874602ab45c.jpg
+---
+
+Here’s what you need to know: Prince William attended the Europa League final in Istanbul
+
+The Prince of Wales has criticised football's financial regulations, saying they are "not fit for purpose" for all clubs.
+
+Prince William, an Aston Villa supporter, claimed the rules are restricting the ambitions of clubs looking to compete with the top teams in English football.
+
+He also questioned whether Villa's owners Nassef Sawiris and Wes Edens would remain as committed for the the longer term if the regulations were not altered.
+
+Speaking to The Claret & Blue Podcast, external he said: "I am frustrated by the rules. I think that they are not fit for purpose for all clubs. I do hope that they look at them.
+
+"I think having a European set of rules, squad cost ratio and then having Premier League financial fair play, they don't quite marry up well enough.
+
+"We need to be alive and mindful that in another five years' time, will our owners still want to be hamstrung by the rules how they are?"
+
+Prince William cited the departure of midfielder Jacob Ramsey, who was sold to Newcastle in 2025, as an example of the impact of the regulations.
+
+Villa's decision to sell Ramsey, a graduate from the club's academy, helped them comply with profit and sustainability rules (PSR) because the transfer fee could be recorded as pure profit in their accounts.
+
+"JJ [Ramsey] loved playing for Villa and to see him go to Newcastle because of regulations and rules was a bitter pill to swallow," he said.
+
+"I hope that the powers that be can find the rules that help clubs not go bankrupt - which is the whole point of it - but also not stifle development and progress.
+
+"I am not just biased, it's Newcastle, too, who feel the pain. It just doesn't quite work as well for everyone."
+
+Prince William also suggested Villa boss Unai Emery deserved a statue at Villa Park having ended the club's 44-year wait for a European trophy last season.
+
+The heir to the throne was in the stands to watch Villa beat Freiburg in Istanbul to win the Europa League, and was pleased with Emery's decision last week to extend his stay at Villa Park until 2031.
+
+"We were all a bit worried about Man United sniffing [around Emery] recently," he explained.
+
+"I will be honest with you, I am dreading the day that Unai walks away from Villa."
+
+'Inconsistent but electric' - why future looks bright for Emery's new Villa
+
+Latest Aston Villa news, analysis and fan views
+
+Follow Aston Villa on BBC Sounds
+
+Pre-match, post-match and topical Villa content
+
+ 
+
+Subscribe and listen for everything you love about Villa
+
