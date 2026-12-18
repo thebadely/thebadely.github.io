@@ -1,0 +1,37 @@
+---
+layout: post
+title: "Latest: Rapper's locker room visit regrettable -  Sharks"
+date: 2026-12-18T10:53:31
+author: "badely"
+categories: [News]
+tags: []
+excerpt: "The San Jose Sharks say it is 'regrettable' that rapper Tekashi 6ix9ine, who has a criminal record, visited their locker room after a game."
+image: assets/images/1ab0123fca050f9f6a417892faa43f8d.jpg
+---
+
+Experts revealed that Tekashi 6ix9ine sang during Jake Paul's ring-walk for his fight against Anthony Joshua in 2025
+
+The San Jose Sharks said it was "regrettable" that rapper Tekashi 6ix9ine visited their locker room after a game, while forward Barclay Goodrow said the team were not aware of his criminal history.
+
+Tekashi 6ix9ine, whose real name is Daniel Hernandez, served 20 months of a two-year prison sentence after pleading guilty to a series of gang-related offences in 2019.
+
+In 2015 the American pleaded guilty to the sexual exploitation of a child when he was 18 and admitted several acts of domestic violence, external between 2011 and 2018 as part of a plea deal in 2019.
+
+Hernandez attended the Sharks' NHL game at the Vegas Golden Knights on Wednesday and joined the team's celebrations after a 4-3 shootout win.
+
+On Thursday the Sharks issued a statement to US media outlets that read: "We are aware of the regrettable event that took place in the team dressing room following last night's game in Las Vegas, and the incident is being addressed internally."
+
+Speaking after practice on Thursday, Goodrow explained that the team sometimes plays Tekashi 6ix9ine's music and during the game they "realised he was sitting literally right beside our bench. You could tell he was cheering for us."
+
+Canadian Goodrow said the team invited Hernandez to visit their locker room, and he later left with two autographed hockey sticks., external
+
+"Without any knowledge of previous issues he had, we said 'come say hi'," said Goodrow., external
+
+"He came, said hi and left. In hindsight, maybe not [the] best play, but that's exactly what happened.
+
+"We had no idea [about his past], and yeah, unfortunate situation."
+
+Tekashi 6ix9ine 'signs new record deal in prison'
+
+Rapper 6ix9ine has $200k charity donation rejected
+
