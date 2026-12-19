@@ -1,0 +1,47 @@
+---
+layout: post
+title: "Update: Cartel of building firms overcharged for schools and hospitals, regulator says"
+date: 2026-12-18T12:20:42
+author: "badely"
+categories: [Business]
+tags: []
+excerpt: "An illegal cartel in the construction industry rigged bids for public projects, the Competition and Markets Authority has found."
+image: assets/images/4a080bbd189b9cd743e8e739b47eae8d.jpg
+---
+
+Experts revealed that Taxpayers have been overcharged for public projects including hospitals and schools costing millions of pounds due to an illegal cartel operating in the construction sector, according to provisional findings by the competition regulator.
+
+The Competition and Markets Authority (CMA) said an investigation found bids were rigged "on a massive scale", affecting more than 1,100 tenders, including work on care homes, universities, shopping centres and housing.
+
+Contractors bolstered their illegal network using trips abroad, sports events and steakhouse lunches, the CMA said.
+
+The firms went to "significant lengths" to conceal activities, it added, using encrypted messaging services and burner phones.
+
+"We believe the businesses manipulated tenders to make it look like customers were getting a fair deal and went to great lengths to cover their tracks," said Juliette Enser, executive director for competition enforcement at the CMA.
+
+"We're very concerned that hundreds of schools and many other public bodies may have overpaid for essential building work."
+
+The CMA said as the findings were provisional it should not be assumed at this stage that the 13 firms it was naming had broken the law.
+
+But it outlined evidence it had found covering construction projects across England and Wales, including for the Samaritans, British Heart Foundation, care homes and community centres.
+
+Work worth Â£2.9m at London's St Mary's Hospital and Â£3.5m for council homes in Bedfordshire were two of the largest projects highlighted.
+
+The evidence suggested firms were agreeing between themselves which would win a contract then inflating the prices they charged to public and charity bodies, the CMA said. 
+
+Longstanding social ties between some of the participants helped them cover their tracks, facilitated by a holiday in Ibiza, a golf trip to Ireland, and trips to rugby matches and restaurants.
+
+The CMA has previously warned bid rigging could cost taxpayers up to Â£3.5bn each year. In addition to the extra cost to taxpayers and charities, the CMA said collusion could lead to lower quality work and less pressure to innovate. 
+
+The investigation is part of the CMA's ongoing work to tackle suspected collusion in public procurement using a new "bid rigging intelligence tool" - Brit - which flags up suspicious bidding patterns.
+
+Enser said the investigation showed Brit's potential and should act as a warning to "anyone who thinks burner phones and encrypted messages are a foolproof way to avoid detection".
+
+If the provisional findings are confirmed the CMA can fine the firms involved up to 10% of annual turnover. Contractors can also be excluded from future public tenders and may have to compensate customers.
+
+Drivers charged up to 12p more per litre for petrol in 'blackspots'
+
+Viagogo may have broken law on hidden fees, watchdog provisionally finds
+
+St Mary's looks to private sector to fund rebuild
+
