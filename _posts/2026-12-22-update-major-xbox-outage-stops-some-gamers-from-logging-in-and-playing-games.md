@@ -1,0 +1,39 @@
+---
+layout: post
+title: "Update: Major Xbox outage stops some gamers from logging in and playing games"
+date: 2026-12-22T12:44:31
+author: "badely"
+categories: [Technology]
+tags: []
+excerpt: "Xbox said it was investigating and 'working to get things back to normal as soon as possible'."
+image: assets/images/b0ca969712413dbe6f9f991610b7663b.jpg
+---
+
+Let's dive into the details: A major Xbox outage has left some gamers unable to sign in to their Xbox Live account and play digital games just before Christmas.
+
+According to outage tracker Downdetector, thousands of people reported problems with the service from 1030 GMT on Tuesday - particularly with launching games and logging in.
+
+On its official support page on X, Xbox said its team was investigating and "working to get things back to normal as soon as possible".
+
+"Any chance you can let us play the games we own offline," replied one gamer, external, highlighting how such issues can leave players locked out of digital-only titles like GTA 6.
+
+Xbox's status page, external says there is a major outage in the account and profile section of its services. 
+
+"You may not be able to sign-in to your XBOX profile, may be disconnected while signed in, or have other related problems," it says.
+
+"Features that require sign-in like most games, apps and social activity won't be available".
+
+It is unclear what has caused the disruption. The BBC has approached Xbox for comment.
+
+"Fresh off a 10 overnight shift just wanted to play GTA, please hurry up and fix this," wrote one person on X, external.
+
+GTA 6 launched in November as a digital version and a physical version with a code in a box, rather than a disc.
+
+Xbox boss Asha Sharma revealed in an August interview with the BBC that gamers would be able to get digital versions of many of the physical games they currently own, potentially meaning their old games can be played on future Xbox consoles without having to put a disc in a drive.
+
+"I know players love physical media, and I know there's a lot of benefits in digital media, and I want to make sure people have a choice," Sharma said. 
+
+The topic around ownership over digital games and the push away from physical media has proven controversial, with Sony announcing new PlayStation games will no longer be released on discs from January 2028.
+
+Sign up for our Tech Decoded newsletter to follow the world's top tech stories and trends. Outside the UK? Sign up here.
+

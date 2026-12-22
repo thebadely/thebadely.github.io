@@ -1,0 +1,57 @@
+---
+layout: post
+title: "New: Who has made Troy's Premier League team of the week?"
+date: 2026-12-21T23:59:48
+author: "badely"
+categories: [Sports]
+tags: []
+excerpt: "After every round of Premier League matches this season, Troy Deeney gives us his team of the week. Do you agree with his choices?"
+image: assets/images/2def660429aabbecad1d7659d09c84da.jpg
+---
+
+It has been recently reported that After every round of Premier League matches this season, BBC football pundit Troy Deeney will give you his team and manager of the week.
+
+Here are this week's choices. Do you agree? Give us your thoughts using the comments form at the bottom of this page.
+
+James Trafford (Leeds United): Only three keepers kept clean sheets - Aston Villa's Zion Suzuki and Brighton's Bart Verbruggen being two.
+
+But Leeds' James Trafford got in the team by default due to the fact that Ipswich can't shoot, so he goes in goal.
+
+Ben White (Arsenal): Two assists, won tackles, got forward and his crazy work-rate just destroyed Manchester United down that right side.
+
+Antonio Silva (Bournemouth): I really, really like this kid. Plays good football, obviously can defend, chips in with a goal.
+
+But I also think he's one of those players that you can just put a little asterisk next to. He won't be at Bournemouth in a year. Someone else will come in and take him off their hands.
+
+Piero Hincapie (Arsenal): Exactly the same as Ben White, except he defended a bit better and scored as well.
+
+Lewis Hall (Newcastle United): I thought he was exceptional. The game needed his overlaps and underlaps because of the sending off for Brentford. I thought Newcastle were very good and he was at the heart of it.
+
+Diego Gomez (Brighton): He just gets better and better and better. Brighton played unbelievable football and he's benefiting from it no end.
+
+Bruno Fernandes (Manchester United): I kind of forced him in if I'm being honest. Two goals, one penalty, one unbelievable ball from Marcus Rashford. He goes in. I didn't think he was great, if I'm being totally honest, but two goals in a team that lost, you kind of have to go into the team.
+
+Cody Gakpo (Liverpool): I thought he was excellent for Liverpool. Bradley Barcola, Alexander Isak and Florian Wirtz were all bought in for Â£100m+ and this kid just continues to showcase time and time again why he is that guy and why he should be there.
+
+He also showed why Manchester City wanted him in the summer. Everyone keeps forgetting about that.
+
+Harvey Barnes (Newcastle United): A very, very good player. A very streaky player, and at the moment he's scored six in six. He deserves to go in. Another two goals this week. Newcastle are up to seventh and no one's really talking about them but he's really quietly got about his business.
+
+Dario Osorio (Crystal Palace): Two goals for the Chilean. Crystal Palace threw away their lead and additional points. They could probably be mid table if they had not thrown these points away in the past couple of weeks. However, Osorio has played well while Ismaila Sarr has been out of the team and he put on a real, real good performance.
+
+Erling Haaland (Manchester City): I was going to put Dominic Calvert-Lewin in. However, you can't go in when you are playing against a really terrible team. That is Fulham who are one of my favourites to get relegated.
+
+Unai Emery (Aston Villa): Masterclass away against Chelsea and against Xabi Alonso. This new young messiah just got schooled on coaching, tactics, understanding what the game needs and implementing a style for his team to follow. 
+
+Then the second his team go down to 10 men, they are able to just manoeuvre, manage, keep hold of the game, keep Chelsea just in front of them. 
+
+Chelsea did not have a shot on target until the 86th minute. I know they had two goals ruled out for offside, but no shots. And Emery brings in Tyrone Mings just to get some vital headers. I just thought tactically he was really, really good and managed the moment after the sending off.
+
+Do you agree with Troy's selections? Who would be in your Team of the Week? Have your say using the comments form below:
+
+Follow your Premier League club on BBC Sport
+
+All your football quizzes in one place
+
+Get football news sent straight to your phone
+
