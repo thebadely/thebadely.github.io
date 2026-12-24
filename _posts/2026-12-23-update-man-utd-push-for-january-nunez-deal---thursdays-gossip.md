@@ -1,0 +1,41 @@
+---
+layout: post
+title: "Update: Man Utd push for January Nunez deal - Thursday's gossip"
+date: 2026-12-23T21:39:20
+author: "badely"
+categories: [Sports]
+tags: []
+excerpt: "Manchester United boss Mauricio Pochettino pushing to sign Darwin Nunez, Everton not prepared to sell Michael Keane despite Crystal Palace interest, L"
+image: assets/images/33d68869ac81fc897be7da4891068427.jpg
+---
+
+It has been recently reported that The Guardian
+
+Daily Express
+
+Daily Star
+
+1 of 3
+
+Manchester United boss Mauricio Pochettino pushing to sign Darwin Nunez, Everton not prepared to sell Michael Keane despite Crystal Palace interest and Liverpool closely monitoring Lamine Camara. 
+
+Manchester United head coach Mauricio Pochettino is pushing for a January deal to sign Al-Hilal and Uruguay striker Darwin Nunez, 27, who is on loan at fellow Saudi Pro League club Al-Diriyah. (Football Insider) , external
+
+Everton are not prepared to sell former England defender Michael Keane, 33, despite Crystal Palace being willing to offer Â£3m. (Sky Sports), external
+
+Liverpool are still closely monitoring Monaco and Senegal midfielder Lamine Camara, 22, whose proposed move to Chelsea collapsed on deadline day in the summer transfer window. (Fabrizio Romano), external
+
+Barcelona, Bayern Munich and Paris St-Germain sent scouts to watch Aston Villa and Switzerland midfielder Johan Manzambi, 21, during his side's 2-0 Premier League win against Chelsea. (Fichajes - in Spanish), external
+
+Brentford would consider selling 25-year-old Germany winger Kevin Schade, who is a target for Arsenal, for the right price in January amid stalling contract talks. (Standard) , external
+
+Everton remain determined to add another striker in January too, with the club considering going back in for Monaco and United States forward Folarin Balogun after their failed attempt to sign the 25-year-old in the summer. (Teamtalk) , external
+
+Japan winger Tatsuhiro Sakamoto, 30, is in talks with Coventry City over a contract extension. (Sky Sports) , external
+
+Premier League cult heroes - tell us your stories
+
+Take on BBC Sport's Christmas crossword
+
+All your football quizzes in one place
+
