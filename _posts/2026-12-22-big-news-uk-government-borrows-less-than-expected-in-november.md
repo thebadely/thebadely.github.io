@@ -1,0 +1,53 @@
+---
+layout: post
+title: "Big News: UK government borrows less than expected in November"
+date: 2026-12-22T10:32:49
+author: "badely"
+categories: [Business]
+tags: []
+excerpt: "Official data show the government borrowed £8.7bn last month, while economic growth has been revised down."
+image: assets/images/c943cd7dbd539b795f12e910def7fe99.jpg
+---
+
+Here’s what you need to know: The UK government borrowed less than forecast in November, official figures show.
+
+Net borrowing - the difference between tax receipts and government spending - reached Â£8.7bn, the Office for National Statistics said, which is lower than the same month last year.
+
+It is better than economists and the Office for Budget Responsibility (OBR) predicted but it is mainly because of a change in the way that the government accounts for student loans. Other data shows the government paid Â£8.1bn in interest on its debt, a record figure for November.
+
+Meanwhile, UK economic growth between July and September was revised down from 0.7% to 0.6%, mainly because of declining activity in the construction sector. 
+
+The OBR, an independent watchdog which produces forecasts based on the government's tax and spending plans, had expected net borrowing to reach Â£9.2bn in November, while economists predicted more than Â£10bn.
+
+But an accounting technicality linked to student loans means net borrowing figures were flattered to the tune of Â£5.9bn. 
+
+"The smaller-than-expected rise in public borrowing in November isn't as good an early Christmas present for the chancellor as it looks," said Paul Dales, chief UK economist at Capital Economics. 
+
+The rising cost of servicing UK debt makes the picture "considerably less festive", according to AJ Bell. 
+
+Its head of financial analysis Danni Hewson said: "That's money which can't be spent on the stuff that really matters to people, like cutting NHS waiting lists or helping households deal with the rising cost of living."
+
+Economists at Pantheon Macroeconomics said that, on the one hand, "public finances have held up remarkably well given the higher interest rates and prices since the war in Iran started".
+
+But it said the government is facing challenges around the Spending Review in 2027. "The government's current plans imply significant real-terms cuts to non-protected departmental budgets and chunky tax increases," it said.
+
+Emma Reynolds, chief secretary to the Treasury, said: "As the prime minister made clear in our Hope for Britain plan, fiscal discipline is at the heart of every decision we make.
+
+"Through the Spending Review next year, we will put prevention and radical rewiring of the state at the heart of our public spending decisions," she added.
+
+Government borrowing for the financial year to date, from April to November, reached Â£117.1bn - which is below the same period in 2025 and lower than the OBR expected.
+
+Last week, Prime Minister Andy Burnham announced his 10-year plan which he described as "fully funded, affordable, credible and deliverable" - though some critics have questioned how it will be paid for.
+
+The plan includes spending Â£2bn more a year on building more council homes in England as well as subsidising travel for young people.
+
+The ONS also released its final reading of economic growth during the third quarter between July and September, which was a little lower than it initially estimated.
+
+Activity in the construction industry "fell back" during the three months, according to Liz McKeown, director of economic statistics at the ONS.
+
+But she said AI and cloud computing investment had supported growth in the services sector, which makes up the majority of the UK's economic output.
+
+Does Andy Burnham's 10-year plan add up?
+
+Chancellor to advise households to consider fixing energy prices ahead of January increase
+

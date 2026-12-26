@@ -1,0 +1,65 @@
+---
+layout: post
+title: "Update: Heavy rain and strong winds to disrupt Boxing Day plans"
+date: 2026-12-26T10:09:42
+author: "badely"
+categories: [News]
+tags: []
+excerpt: "After the exceptionally mild Christmas Day, heavy rain and strong winds could impact Boxing Day plans across the UK, as Simon King explains"
+image: assets/images/f5435db4a49c6e2c06a0958b21f58c9b.jpg
+---
+
+According to new developments, Heavy rain spreading south-east across many parts of the United Kingdom could bring disruption to Boxing Day plans.
+
+The Met Office has issued a yellow warning for heavy rain in central and south-west Scotland until 14:00 GMT where there could be travel disruption and localised flooding.
+
+There will also be some strong winds, especially around coastal areas along with strong currents and high waves.
+
+And after the mildest Christmas Day in over a century, it will turn colder as air starts to move in from the north.
+
+Colder air will follow the heavy rain south-east across the UK with temperatuers dropping during the afternoon
+
+Most parts of the UK will experience some persistent rain through the day.
+
+There will also be a squall line - a narrow band of intense rain and stronger winds - which could bring some difficult conditions for some, especially on the roads.
+
+With the most persistent rain likely around central and south-west Scotland, rainfall totals could be as high as 40mm leading to flooding in places.
+
+While persistent rain will clear from Scotland, Northern Ireland, north-west England and Wales with some brighter or sunnier spells, there will be some heavy showers and thunderstorms.
+
+And as colder air starts filtering south-east, temperatures will begin to fall as the day progresses.
+
+This means some of the showers around Scotland could fall as snow over the higher ground.
+
+Festive sea swimmers at Gyllyngvase Beach in Falmoth on Christmas Day morning
+
+With the combination of strong winds, high tides and strong currents, there may be hazardous conditions around coastal areas.
+
+The Royal National Lifeboat Institution is urging swimmers to take care if they are planning to get into the water for traditional festive dips.
+
+Some Boxing Day events have been cancelled such as the the Walrus Dip at Cefn Sidan Beach near Pembrey Country Park, Camarthenshire.
+
+Other events in Cornwall and Cumbria have also been cancelled.
+
+Coastguards at Falmouth in Cornwall have warned against sea swimming during Christmas as the conditions are expected to be "really dangerous".
+
+The weather for the week ahead will be quite changeable as an area of low pressure affects the UK.
+
+This will bring some areas of rain, particularly to northern and western parts of the UK with strong winds at times.
+
+And while temperatures will be around average to start the week, colder air will start to move in from mid-week.
+
+Widespread frosts are then likely, particularly in the north.
+
+There is also the risk of some snow for the closing days of 2026.
+
+Much of this will be typical for the time of year and focused over the higher ground of Scotland, Northern Ireland, northern England and north Wales.
+
+However, there is the possibility of sleet or wet snow down to lower levels at times.
+
+Stay up to date with the latest forecast on the BBC Weather app.
+
+UK sees one of its mildest Christmas Days on record
+
+Monthly Outlook
+
