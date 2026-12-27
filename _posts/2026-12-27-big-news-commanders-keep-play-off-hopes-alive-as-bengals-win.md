@@ -1,0 +1,79 @@
+---
+layout: post
+title: "Big News: Commanders keep play-off hopes alive as Bengals win"
+date: 2026-12-27T10:44:03
+author: "badely"
+categories: [Sports]
+tags: []
+excerpt: "The Washington Commanders keep their play-off hopes alive and the Cincinnati Bengals close in on confirming a post-season place as they both secure vi"
+image: assets/images/792802736061c97a1010eb8579fab31b.jpg
+---
+
+According to new developments, Antonio Williams scores a touchdown for the Washington Commanders in the fourth quarter against the Minnesota Vikings
+
+The Washington Commanders kept alive their slim play-off hopes with a comeback victory at the Minnesota Vikings.
+
+The Commanders were 10-0 down and facing elimination from the post-season but scored 17 unanswered points to snatch victory 17-10.
+
+A Kirk Cousins touchdown helped the Vikings take control before Jacory Croskey-Merritt scored to bring the Commanders level at 10-10 in the third quarter.
+
+Jayden Daniels found Antonio Williams for what turned out to be the match-winning touchdown in the fourth quarter, although Cousins threw an NFL season-high 17th interception inside the final two minutes with the Vikings seven yards from the end zone.
+
+The defeat meant the Vikings missed a chance to secure a play-off spot, although with 10 wins and five losses they are still in a strong position, while Washington are at 7-7-1. To reach the play-offs, the Commanders must win their final two games and hope NFC East divisional rival the New York Giants (8-5-1 and visit Detroit 01:15 GMT on 29 December) slip up.
+
+The four division winners from each of the AFC and NFC conferences advance to the post season, as well as the three best teams from each conference not to win their division.
+
+The Cincinnati Bengals are top of the AFC North and closed in on confirming a post-season place with a 41-23 victory over the Indianapolis Colts.
+
+Quarterback Joe Burrow threw four touchdown passes for the Bengals as they improved to 10-5 for the season.
+
+Burrow, who made 17 of 23 passes for 117 yards, found Mike Gesicki, Ja'Marr Chase, Tee Higgins and Samaje Perine in the end zone.
+
+The Colts, who are out of the play-off picture, had five turnovers which led to 24 Cincinnati points as they slipped to 4-11 for the season.
+
+How does the NFL work?
+
+D'Andre Swift (centre) celebrates with his Chicago Bears team-mates Caleb Williams (left) and Jeffery Simmons after a win against the Green Bay Packers
+
+In an action-packed Christmas Day, the Chicago Bears clinched a play-off spot, the Buffalo Bills edged closer to securing the number one seed and the Los Angeles Rams moved to the brink of missing out on the post-season line-up in the NFL.
+
+The Bears withstood a late rally from the Green Bay Packers to win 21-19 as they secured a ninth victory in 10 outings.
+
+A Rome Odunze touchdown gave Chicago the lead over their divisional rivals at their Soldier Field stadium before the Packers responded when Matthew Golden caught a pass from Jordan Love.
+
+D'Andre Swift, who rushed for 63 yards, scored two touchdowns to help the Bears take a 21-10 lead and, despite the Packers reducing the deficit to two points when Savion Williams was found in the end zone, the Bears held on for victory.
+
+The Bears, with a 12-3 record, are on course to be second seeds in the NFC while the Packers (8-7) are ninth in the play-off standings with an outside chance of clinching a wildcard spot with two games to go.
+
+Josh Allen found DJ Moore for a 46-yard touchdown pass with one minute 10 seconds left as the Bills dramatically beat the Denver Broncos 24-20.
+
+Allen completed 26 of 39 passes for 291 yards and three touchdowns for a Bills side who are 13-2 for the season and now almost certain to be top seeds in the AFC.
+
+Buffalo moved 10-3 in front after a Dalton Kincaid touchdown, only for a third field goal from Denver's Wil Lutz to close the gap to 10-9.
+
+A Pat Bryant touchdown helped Denver take a 17-10 lead before a Khalil Shakir score levelled the match.
+
+A Lutz field goal put the Broncos back in front only for the Bills to have the final word when Allen found Moore.
+
+The Bills can secure the AFC's top spot, which would secure a first-round bye in post-season, if the Jacksonville Jaguars fail to beat the Dallas Cowboys on Sunday.
+
+Denver are 11-4 for the season and second in the AFC.
+
+The Los Angeles Rams took the lead at the Seattle Seahawks through a Blake Corum touchdown but went on to lose 20-13.
+
+Corum had put the Rams in front before AJ Barner responded for the Seahawks.
+
+The game was tied at 10-10 going into the fourth quarter when the Seahawks pulled away, through a Jaxon Smith-Njigba touchdown and Jason Myers field goal, on the way to victory.
+
+The Rams are eighth in the NFC with an 8-7 record, while the Seahawks are 10-5 and look certain to secure a wildcard spot.
+
+On Christmas Eve, the Houston Texans (6-9) were 17-13 winners against the Philadelphia Eagles.
+
+Houston's Foster Moreau and rival Tank Bigsby traded touchdowns before, with the score at 10-10, a Jake Elliott field goal put Philadelphia 13-10 in front.
+
+However, CJ Stroud found Marvin Harrison Jr to give Houston, who are 6-9 for the season, the win against an Eagles side who are 4-11 and prop up the division.
+
+What is it like to play sport on Christmas Day?
+
+The 26 best sports photos of 2026 - and the stories behind them
+
