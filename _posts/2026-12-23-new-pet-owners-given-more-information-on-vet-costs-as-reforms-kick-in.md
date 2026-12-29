@@ -1,0 +1,49 @@
+---
+layout: post
+title: "New: Pet owners given more information on vet costs as reforms kick in"
+date: 2026-12-23T15:14:00
+author: "badely"
+categories: [Business]
+tags: []
+excerpt: "Large UK vets must now publish price lists for common treatments and clearer breakdowns of pet care plans"
+image: assets/images/451ca7a1dadbd206e29dbdc01dc1a4fa.jpg
+---
+
+According to new developments, Large vet practices in the UK must now publish price lists for common treatments and clearer breakdowns of pet care plans under new rules.
+
+The changes are aimed at helping pet owners better compare costs and assess the value for money of treatments, the Competition and Markets Authority (CMA) said. The watchdog hopes this will boost competition and drive down prices. 
+
+They are the first major reforms introduced by the CMA after its investigation into the sector found prices had been rising at nearly twice the rate of inflation.
+
+Critics have warned the measures will hit independent vets hardest and benefit the six firms that own more than two-thirds of practices.
+
+Whatâs Happening to Your Vet Bills?
+
+About 60% of UK households own a pet and the CMA says the vets sector is worth more than Â£6.7bn.
+
+As part of the measures, which came into force on Wednesday, practices must also provide clearer information about cremation options and associated costs.
+
+The measures affect vet businesses with 15 practices or more. Smaller firms will have to introduce the same changes by March.
+
+A cap on the initial cost of written prescriptions from vets at Â£21.40 will come into effect next year.
+
+The timelines for when vets need to bring in the fixes depends on the exact regulation and the group's size. The CMA sets it out here., external
+
+Juliette Enser, CMA executive director for markets, said the reforms were aimed at helping pet owners "make the right choices without confusion or unnecessary costs".
+
+But she said they can only go so far, and the government needs to modernise 60-year-old legislation that's "no longer fit for purpose".
+
+"We back the government's proposals, which if taken forward, will ensure that vet businesses are accountable to an independent regulator, while offering pet owners more protection and a fairer deal," she added.
+
+The British Veterinary Association, which represents around 19,000 vets and vet students in the UK, said practices were "for the most part already complying" with the measures being introduced by the CMA.
+
+Its senior vice president Dr Rob Williams said the biggest benefit for pet owners, animals and vets would be for for the CMA to back its calls for an overhaul of the Veterinary Surgeons Act, including regulation of vet businesses.  
+
+Separate to the CMA rules, the Department for Environment, Food and Rural Affairs said the government was "taking forward wider reforms to modernise veterinary regulation, building on its Veterinary Surgeons Act White Paper". 
+
+It said these proposals include more oversight and accountability and would "give pet owners a clearer route to resolving complaints". 
+
+How have vet charges affected you? Will the reforms make a difference?
+
+Vet prescription fees capped under rule changes
+

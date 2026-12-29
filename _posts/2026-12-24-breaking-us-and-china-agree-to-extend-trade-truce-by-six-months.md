@@ -1,0 +1,81 @@
+---
+layout: post
+title: "Breaking: US and China agree to extend trade truce by six months"
+date: 2026-12-24T14:25:11
+author: "badely"
+categories: [Business]
+tags: []
+excerpt: "The move comes as Trump considers tighter US chip restrictions, a move criticised by Beijing."
+image: assets/images/398340480b10a0f249f834cd6378fb94.jpg
+---
+
+According to new developments, Chinese leader Xi Jinping and President Donald Trump in Beijing in May
+
+The US and China have agreed to extend their trade truce by six months, Treasury Secretary Scott Bessent and Trade Representative Jamieson Greer announced on Wednesday.
+
+The pair said in a statement that the extension "avoids unnecessary disruption to the economy, while we intensify our efforts to restore critical industries".
+
+The move comes as US President Donald Trump weighs whether to approve a sweeping bipartisan law to tighten restrictions on advanced American semiconductor exports - a proposal that Beijing has criticised. 
+
+China's Commerce Ministry confirmed the agreement, saying the sides will work together to "promote the stable development" of their economic ties.
+
+The extension follows "important consensus reached by the two heads of state" during their most recent meeting in Miami this month, the Ministry added.
+
+Bessent posted on X that Washington's relationship with Beijing was "the strongest it has ever been" on the back of four "historic" meetings with President Xi Jinping.
+
+"We will continue to work with our Chinese counterparts to deliver a trading relationship that brings more production back to the US, while safeguarding our national security," Bessent wrote.
+
+The existing trade truce, which put a pause to steep tariffs threatened between the sides, was set to expire on 10 January.
+
+Trump confirmed the six-month extension during an event in Florida, saying the move would help "avoid further escalation" and allow the US to "continue our unprecedented progress".
+
+The truce extension would also be great for farmers, Trump said during a signing of a new law that will expand access to loans and other measures for American producers.
+
+Beijing had previously agreed to buy more US agricultural products as part of a truce agreement with the White House. 
+
+The latest agreement was "good for China, and it's good for us because China's our number one buyer, and they're going to buy now more than they've ever bought before," Trump said.
+
+US Treasury Secretary Scott Bessent and Trade Representative Jamieson Greer pictured in September 
+
+The president has long argued that tariffs would address trade imbalances between the US and its economic partners.
+
+Last year, the US bought more than $200bn more goods from China than it sold to it, down by roughly half from its 2018 peak.
+
+The extension means that the trade truce agreement struck by the sides in South Korea in October 2025 will now stay in place until at least 10 July next year. 
+
+The sides had agreed to a substantial reduction in tariffs between the world's two biggest economies as well as the removal of export controls that threatened to impair global economic growth.
+
+As well as agreeing to buy more US agricultural goods under the deal, Beijing promised to suspend export restrictions on rare earths, which are essential for most technology manufacturing and of which China refines 90% of global supplies.
+
+The latest extension will benefit both sides given the new export controls on computer chips passed by Congress this week, former Assistant US Trade Representative for China Jeff Moon told the BBC.
+
+Michael Beeman, a former US trade official during Trump's first term, told the BBC the US administration "appears eager to provide assurance to markets that the status quo with China will not be disrupted for now".
+
+What remained unsaid, according to Beeman, was whether any progress had been made on moving beyond the current status quo.
+
+A person familiar with the agreement told the BBC it was achieved thanks to the success of this year's four meetings between President Trump and President Xi.
+
+The extension will give the two sides more time to work through their outstanding disagreements, such as export controls on computer chips and other technology.
+
+It will also allow the US to make more progress in its efforts to expand domestic supplies of critical minerals and magnets.
+
+The US government has been supporting companies such as MP Materials and USA Rare Earths in increasing their production.
+
+This video can not be played
+
+Watch: Why the US plans to restrict AI chip exports matters
+
+Trump has so far declined to commit to signing the export control legislation that would restrict sales of the most advanced American AI chips abroad.
+
+Semiconductors are at the centre of the US and China's technology race as chips power AI development, modern military systems and economic competitiveness.
+
+The US president would need time to work out an arrangement with Beijing and prevent retaliation, Moon said.
+
+Beijing, meanwhile, wants the time because it believes Trump has temporarily lost control of US export policy, but could gradually blunt Congress's tougher measures through weak enforcement, Moon added.
+
+Beijing has threatened retaliation over the proposed chip law, calling the rules "egregious in nature".
+
+China is winning one AI race, the US another - but either might pull ahead
+
+Why new US chip controls will be all but impossible to enforce
+

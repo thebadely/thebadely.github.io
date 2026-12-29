@@ -1,0 +1,43 @@
+---
+layout: post
+title: "Big News: McInnes warns of Dundee threat to Premiership leaders"
+date: 2026-12-29T14:03:29
+author: "badely"
+categories: [Sports]
+tags: []
+excerpt: "Derek McInnes tells his Rangers players that their 2-2 draw at Dens Park in October means the Scottish Premiership leaders cannot take victory for gra"
+image: assets/images/default.jpg
+---
+
+According to new developments, Derek McInnes' side have overtaken Celtic at the top of the Premiership
+
+Derek McInnes has told his Rangers players that their 2-2 draw at Dens Park in October means the Scottish Premiership leaders cannot take victory for granted when Dundee visit on Wednesday.
+
+The Glasgow side extended their unbeaten run to 20 games â 18 wins and two draws â with a 4-1 triumph at Kilmarnock on Boxing Day.
+
+It took Rangers four points clear of city rivals Celtic at the top of the Scottish Premiership at the halfway stage of the season.
+
+But McInnes warned: "Dundee's a reminder and obviously, when you look at the run, the two draws we've had, we done so much right to turn that game around."
+
+'Excellent' display from Rangers ahead of season-defining week
+
+From the sublime to the ridiculous - the A to Z of Scottish football in 2026
+
+Rangers came back from a goal down to lead 2-1 before a mistake by midfielder Dan Neil allowed the home side, then managed by Steven Pressley, to grab a point.
+
+Since then, Pressley has resigned and the Dark Blues arrive having lost six in a row away from home but having secured their first win under caretaker David Longwell with Saturday's 3-2 defeat of St Mirren.
+
+"It wasn't so long ago that they caused us problems and again a lot of those same players are still there and we have got a job to do," McInnes said.
+
+"Sometimes you play teams in really good form and sometimes you play teams who are struggling for a result. It's just the way it is in a league campaign.
+
+"And back then, when we faced Dundee, they were I think third, fourth in the league and flying high.
+
+"Dundee are a team who are more than capable of scoring goals and caused us enough problems in that game for us to be mindful that we need to keep the focus."
+
+McInnes added that Rangers good run means the "boys are looking forward to it and they're enjoying their work".
+
+Visit our Rangers page for all the latest news, analysis and fan views
+
+Get Rangers news notifications in the BBC Sport app
+

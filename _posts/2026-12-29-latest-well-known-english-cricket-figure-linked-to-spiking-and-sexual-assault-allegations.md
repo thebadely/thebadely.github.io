@@ -1,0 +1,27 @@
+---
+layout: post
+title: "Latest: Well-known English cricket figure linked to spiking and sexual assault allegations"
+date: 2026-12-29T13:57:24
+author: "badely"
+categories: [Sports]
+tags: []
+excerpt: "Police investigating a well-known figure in English cricket over allegations of spiking and sexual assault have submitted a file of evidence to the CP"
+image: assets/images/f2950cb337010be08716c69761e40fe4.jpg
+---
+
+Here’s what you need to know: The alleged assault took place in May 2025
+
+Police investigating a well-known figure in English cricket over allegations of spiking and sexual assault have submitted a file of evidence to the Crown Prosecution Service.
+
+The man was questioned under caution by the Metropolitan Police after a complaint was made about an alleged spiking and sexual assault at a pub in London in May 2025.
+
+In a statement on Tuesday, police said: "We are currently investigating allegations of spiking and sexual assault against two women following an incident that took place on Thursday, 22 May 2025 at a pub in the SW6 area.
+
+"Two women are believed to have been spiked with one also allegedly sexually assaulted.
+
+"A man in his 40s was interviewed under caution on Thursday, 5 June 2025.
+
+"A file has been submitted to the Crown Prosecution Service for consideration of any charges. We await their decision."
+
+The England and Wales Cricket Board was contacted by BBC Sport and made no comment.
+

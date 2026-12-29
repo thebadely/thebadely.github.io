@@ -1,0 +1,63 @@
+---
+layout: post
+title: "Big News: Scoring 1,000 goals would top winning Ballon d'Or - Ronaldo"
+date: 2026-12-28T17:40:29
+author: "badely"
+categories: [Sports]
+tags: []
+excerpt: "Cristiano Ronaldo says scoring 1,000 competitive goals would be a greater achievement than winning the Champions League or Ballon d'Or."
+image: assets/images/e80d53e50ac83159e3b7b8aea9480627.jpg
+---
+
+Let's dive into the details: Cristiano Ronaldo joined Al-Nassr in December 2022
+
+Cristiano Ronaldo says scoring 1,000 competitive goals would be a greater achievement than winning the Champions League or Ballon d'Or.
+
+The Al-Nassr forward sits on 992 competitive goals and is aiming to become the first player to reach 1,000.
+
+Since making his professional debut for Sporting in August 2002, Ronaldo has scored 846 times at club level and hit a further 146 goals for Portugal.
+
+The 41-year-old has enjoyed an illustrious career, winning 38 major trophies for club and country, including five Champions League titles.
+
+He has also been recognised individually, winning the Ballon d'Or on five occasions, but believes reaching 1,000 goals would be his greatest achievement.
+
+"For sure 1,000 goals will come - but enjoy, day by day. This is the approach," Ronaldo said at the Globe Soccer Awards.
+
+"It will probably be one of the most important trophies of my life. It will be even better than my first Champions League win or Golden Ball [Ballon d'Or].
+
+"I feel a little bit anxious but that's part of being human. I feel pressure but the world also makes me feel pressure - I can handle that."
+
+Good Bad Billionaire
+
+Cristiano Ronaldo: Football's First Billionaire Player
+
+3 July 2026
+
+How Cristiano Ronaldo went from childhood poverty to record-breaking footballer and one of the most recognisable people on the planet.
+
+Ronaldo scored his 992nd goal in the Saudi Super Cup final on 23 December, helping Al-Nassr beat Al Ahli 3-1.
+
+It was his 145th goal for the club - the same tally he reached at Manchester United - in his 169th appearance.
+
+Ronaldo, who was awarded the inaugural 'Greatest' prize at the Globe Soccer Awards, could be back in action on 1 January when second-placed Al-Nassr host Saudi Pro League leaders Al-Hilal.
+
+Guinness World Records says Brazil legend Pele scored 1,279 goals between 1956 and 1977, but that record also includes friendlies and exhibition games.
+
+Ronaldo retired from international football with Portugal in November after making 234 appearances, but he has yet to signal an end date for his career in domestic football - despite appeals from his wife Georgina Rodriguez.
+
+"In the car this evening, we had a chat, my wife and my friends, speaking about the 1,000 goals. My wife said to me: 'Come on Cristiano, eight goals and you retire, then you will be with me more'," Ronaldo said.
+
+"I said, 'let's see, let's see'. I live in the moment, I still feel good and score goals, the future I don't know. I want to give you the answer and I don't know. Let's see what will happen.
+
+"This is my life and my passion. This will be forever."
+
+This video can not be played
+
+Football stars arrive at Soccer Awards
+
+Follow your club with BBC Sport
+
+Listen to the latest Football Daily podcast
+
+Get football news sent straight to your phone
+
