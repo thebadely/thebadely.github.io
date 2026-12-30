@@ -1,0 +1,95 @@
+---
+layout: post
+title: "Latest: Trump says US talking to Cuba 'on daily basis' after strikes"
+date: 2026-12-30T07:34:28
+author: "badely"
+categories: [News]
+tags: []
+excerpt: "The attack has drawn international criticism, with UN chief Guterres saying it was in 'violation of international law'."
+image: assets/images/71789c44414c90057060eaf4d551e31d.jpg
+---
+
+Here’s what you need to know: This video can not be played
+
+Watch: Trump says Secretary of State Marco Rubio having 'extremely good talks' with Cuba
+
+Donald Trump has said the US is communicating regularly with Cuban officials, two days after American strikes on the island which have drawn fierce international criticism.
+
+Trump said Secretary of State Marco Rubio was holding "extremely good talks" with Cuban figures on a "daily basis, an hourly basis". He said Rubio would discuss US terms, without giving further details.
+
+"We want to see a free Cuba," Trump said, adding it is "going to happen â hopefully quickly". "If it's not quickly, it doesn't matter. It's going to happen."
+
+At an emergency meeting of the UN Security Council, UN chief Guterres said the strikes were in "violation of international law".
+
+Guterres branded the attack a "dangerous escalation".
+
+On Monday, Trump announced that US forces had launched "a precision strike" on a shipyard in Havana, accusing Cuba of "covertly building, developing and testing" weapons at the site that could threaten the US and its interests.
+
+That followed months of economic pressure including an oil blockade that had plunged the island nation's economy further into crisis.
+
+What reasons are US leaders giving for Cuba strike? 
+
+Addressing a meeting of Latin American leaders who are part of the US-led Shield of the Americas coalition, Trump said Cuba was weaponising and arming attack drones, comparing them to those used by Ukraine.
+
+Several defence analysts had already cast doubt on his administration's claims, saying the drones pictured in Havana were unlikely to pose anything beyond a minimal threat to the US. 
+
+But the US president said not everything known by Washington had been publicly released. 
+
+"These are weapons that are very powerful. Some of them were older technology, but they were very powerful nevertheless. And some were new technology, and we're looking into where that came from. Could have been Iran," he said.
+
+America would "never seek permission to defend itself", he added.
+
+He also suggested Iran could have supplied some of the weaponry that was targeted in the US strikes against Cuba, without providing evidence.  
+
+The Reuters news agency reported that Trump was briefed last year on Israeli intelligence indicating that Iran had delivered drones to the island that could be used to attack the US. The intelligence suggested Trump's Mar-a-Lago estate could have been one of the targets, according to the Reuters report. 
+
+With the president under pressure to provide evidence that Cuba posed a threat, the comments will only add to accusations in Washington that the bombing is more about political and economic control than national security.
+
+Earlier, the administration's justification for the strike was laid out by Waltz in his statement to the UN Security Council. 
+
+US Ambassador Mike Waltz branded Cuba a "failed state"
+
+Without offering any new evidence, he said Cuba was developing "critical infrastructure" to produce drones capable of attacking Florida and commercial shipping lanes.
+
+"There is zero reason to have an arsenal of one-way suicide attack drones... to be developed right off our shores," Waltz said.
+
+The US envoy went on to call on Cubans to "demand the freedom to choose your own leaders", and have the same freedoms as other countries in the Caribbean.
+
+"The people of Cuba deserve the same freedoms as all of the countries represented here today," he added.
+
+Responding, Cuban representative Ernesto SoberÃ³n GuzmÃ¡n described Cuba as a "small neighbouring and peaceful country that does not pose any type of threat whatsoever to the United States or any other nation" and insisted that Cuba had not developed offensive weapons to attack the US.
+
+He said Cuba "condemns and rejects" the US's "totally illegal" and unprovoked military aggression, which he said constituted an "extremely grave violation of international law".
+
+Representatives from Russia and China also condemned Monday's attack.
+
+Cubans tell of anxiety and fears over what comes next
+
+US strike on Havana in maps and images
+
+Why US strike on Cuba won't play out like its attack on Venezuela
+
+This video can not be played
+
+US strike on Cuba violated international law, UN secretary general says
+
+There "can be no justification" for the US strikes, said Russia's envoy Vassily Nebenzia, who added that "it is telling" that Trump's government has "been unable" to prove the existence of Cuban plans to develop weapons to threaten the US.
+
+China's representative, Fu Cong, told the meeting that after Monday's strikes, the international community "cannot help but ask" who is undermining international peace and "flagrantly" violating the sovereignty of other countries.
+
+The criticism from China and Russia amounted to accusations of hypocrisy - that America was the one wanting to bully its neighbours and dominate its own backyard.
+
+That is a real problem for countries in Europe who have been trying to isolate Russia over its invasion of Ukraine or who worry about China's intentions with Taiwan. 
+
+They want the US to champion the international rules system - now it was being accused of undermining them. 
+
+Earlier French President Emmanuel Macron had said the strike "was carried out in violation of international law", while Germany said it had not had "sufficient information to suggest that a military intervention would be consistent with international law" and Prime Minister Andy Burnham said the UK had not "seen evidence to justify US action in Cuba and can't support it".
+
+That criticism from France and the UK is putting more distance between Washington and its allies in Europe, a reality that is usually not lost on Trump.
+
+Have you been affected by the strike? Do you or your family live in Cuba? Get in touch if it is safe to do so.
+
+Trump said Cuba's drones and weapons were a threat - what do analysts believe? 
+
+Trump chose a limited strike on Cuba - but what comes next is unclear
+

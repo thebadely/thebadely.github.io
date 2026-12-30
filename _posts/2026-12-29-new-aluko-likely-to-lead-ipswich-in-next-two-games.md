@@ -1,0 +1,55 @@
+---
+layout: post
+title: "New: Aluko likely to lead Ipswich in next two games"
+date: 2026-12-29T17:20:53
+author: "badely"
+categories: [Sports]
+tags: []
+excerpt: "Sone Aluko is likely to stay in charge of Ipswich Town for their next two Premier League games as they search for a replacement for Gary O'Neil."
+image: assets/images/e21596225c05cc3462aa4483ef0be767.jpg
+---
+
+Let's dive into the details: Aluko made seven senior international appearances for Nigeria
+
+Sone Aluko is likely to remain in charge of Ipswich Town for their next two Premier League games as they continue to search for a replacement for Gary O'Neil.
+
+O'Neil was sacked after just six months on 20 December following a 10-game winless streak which left the club 19th in the Premier League table.
+
+Former Huddersfield and West Brom boss Carlos Corberan, who left Valencia in September, has been linked with the vacant role.
+
+However, Aluko - who was an assistant first-team coach to O'Neil - is likely to remain in the dugout for Ipswich's home game against Chelsea on Wednesday and their trip to Arsenal on Saturday. 
+
+"The outside noise, I let very little of it in to be honest with you," Aluko said on Tuesday.
+
+"For whoever comes in, when they pick up the team, this is a team that is training well, prepared, mentally in a good spot - I am just trying to leave it in a better spot than where I found it and that's all I'm trying to do."
+
+England assistant manager Anthony Barry was another name linked with the job, but he will remain with the Three Lions after talks collapsed.
+
+The Tractor Boys are bottom of the Premier League table with 13 points from 17 games this season.
+
+Aluko, an ex-Nigeria forward, became the first former African international to take charge of a Premier League game in Saturday's 0-0 draw against Brentford.
+
+"History is made in some way but history is made by very normal, flawed people," the 37-year-old said on Tuesday.
+
+"I am not anything special, I just happy to be the one that has done it. Hopefully there will be many more after me."
+
+Aluko's former clubs included Aberdeen, Rangers, Hull City and Ipswich, where he finished his playing career.
+
+"I am proud that I am the first one but hopefully I give belief to others that there are opportunities here for us and that we can go out and do a good job too," he added.
+
+"Africans, Nigerians, whoever it is after me - young coaches like me, there is a chance and when you get it, have a good swing at it."
+
+This video can not be played
+
+'It's a super-proud moment' - Aluko
+
+Follow Ipswich Town on BBC Sounds
+
+Pre-match, post-match and topical Blues content
+
+29/12/2026
+
+Subscribe and listen for everything you love about Ipswich
+
+Latest Ipswich Town news, analysis and fan views
+

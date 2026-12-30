@@ -1,0 +1,107 @@
+---
+layout: post
+title: "Big News: 'She's world class' - Greaves' historic run is just the start"
+date: 2026-12-29T22:21:16
+author: "badely"
+categories: [Sports]
+tags: []
+excerpt: "If you hadn't heard of Beau Greaves, recent weeks will have been quite an education. BBC Sport looks at her career so far."
+image: assets/images/323935e7385049245b9dee10505753c1.jpg
+---
+
+Experts revealed that Beau Greaves started the PDC World Championship ranked 73rd
+
+If you hadn't heard of Beau Greaves, recent weeks will have been quite an education.
+
+The 22-year-old from Doncaster made history by becoming the first woman to reach the last 16 at the PDC World Championship.
+
+While she was unable to go further after being beaten by former world champion and 24th seed Rob Cross to miss out on a place in the quarter-finals, her place in darts folklore is assured.
+
+Greaves went one step further than Queen of the Palace Fallon Sherrock, who became the first woman to win at the event when reaching round three in 2020.
+
+Her 4-2 win over tournament debutant Jack Drayton, which followed a 3-0 victory over eighth seed James Wade in round one and a comeback success over Germany's Gabriel Clemens in round two, earned Greaves Â£60,000 in prize money and a rise to 54th in the provisional world rankings.
+
+Bizarrely, this means she cannot play in the Women's Series - the primary tour of women's events - as this is classed as a secondary tour and PDC rules prohibit any top 64 players from competing in any such events.
+
+Since 2022, Greaves has won 63 of the 100 Women's Series events she has played in. That includes a run of 17 consecutive titles across 2025 and 2026, as well as winning the final six events of 2026 plus three of the past four Women's Matchplay titles.
+
+"I've had a really good first year [with a tour card]," Greaves told BBC Radio 5 Live before her record-breaking third-round win. "I've qualified for Euro Tours and my ranking was really good before the Worlds anyway. 
+
+"To have a good run in the Worlds and push yourself up into the top 64 is just a really big bonus to have that. It's a really big achievement for me and I feel proud of myself."
+
+Asked about potentially not being able to play in women's events, Greaves added: "It's a strange one. I've always loved the women's game - it's what I always played in.
+
+"I never thought I'd commit myself to the men's side of the game and it's just gone really well. It's gone better than I ever thought it would. 
+
+"Playing with the men and on the Pro Tour has really improved me, so I think I'm only going to get better. I could fall out of the top 64 so I need to keep concentrating and keep moving up the rankings."
+
+This video can not be played
+
+I never thought I'd be here - Greaves
+
+Greaves makes history with comeback & Littler wins
+
+Why could Greaves not be allowed to play women's events?
+
+Greaves started playing darts aged 10 on the board in her brother's bedroom - she even won a Blue Peter badge for her darting exploits - and watched Sherrock's wins between playing Fortnite.
+
+When she was 12, she featured in a BBC Sport video that predicted she would become the first women's player to earn Â£1m. Her career earnings so far are just over Â£425,000.
+
+She won her first women's world title aged 18 in 2022 and defended it in the following two years. She has been top of the Women's Series rankings every year since 2023.
+
+Finishing second in the 2025 development tour meant she earned a PDC tour card, and playing against her male counterparts more often.
+
+This year has seen her stock rise.
+
+In February, she became the first woman to a hit nine-darter on the PDC Tour and, in April, she was the first to claim a PDC ranking title when she beat former world champion Michael Smith to win the Players Championship 11 event in Milton Keynes.
+
+Her run to the fourth round of the World Championship means she has earned Â£161,750 since getting her tour card.
+
+The PDC order of merit works on a two-year rolling system. Greaves only has one year of earnings to contribute to her ranking so far so, with a similar 2027 to 2026, she would rise higher.
+
+"A lot has been said about how good a women's darts player she is, she's just a great darts player. Simple as that. Male or female, couldn't care less," said former World Matchplay finalist Wayne Mardle on Sky Sports.
+
+"The way she carries herself and strolls around the stage, even when she's in trouble, there doesn't seem to be any panic. That is hard to do."
+
+Her first PDC World Championship was in the 2023 event, but she turned down her place in the following two years.
+
+She was knocked out in the first round by 22nd seed Daryl Gurney, but this year's run to the fourth round is making Greaves eat her own words.
+
+In 2024, she said: "Men's and ladies' darts should be separate. I don't think any lady will ever go to Ally Pally and win that. If you think that, you're being silly."
+
+Asked if a woman could win the PDC world title, she recently said: "You can't imagine it'll happen soon but you never know. I don't think it's impossible.
+
+"I just think it's probably going to take an extremely good run to do it, doing it consistently over a long format."
+
+This video can not be played
+
+When Michael Van Gerwen met 12-year-old Beau Greaves
+
+Greaves' dream run ended against 2018 world champion Rob Cross in the last 16, where a nervous start from her - combined with some brilliant arrows from 'Voltage' - saw him rattle off 10 legs in a row.
+
+While Greaves could barely get a dart at doubles, Cross played brilliantly including two 170 checkouts.
+
+The often rowdy Alexandra Palace crowd, hoping to see more history made, were unusually subdued.
+
+But Greaves was finally able to show her class by winning the 11th leg - before coming from behind to win the fourth set.
+
+After winning the set with back to back darts in double 20, Greaves raised her arms and beamed at a cheering crowd which has taken the woman from Doncaster in as a favourite during this tournament.
+
+She was not done either. After Cross missed match dart, Greaves checked out with 108 to steal set five from under his nose and make it 3-2 overall.
+
+Cross however gathered himself to see out the match 4-2 - but in raising Greaves' arm to the sky on the oche, he acknowledged he had been given a scare.
+
+Defeat means Greaves misses out on a possible meeting with world number one and back-to-back world champion Luke Littler in the quarter-finals.
+
+But looking to the future, beyond this World Championship, this is surely only the beginning for Beau.
+
+"Honestly, we know she's world class and ridiculous at what she does," said Mardle on Sky Sports. "It wouldn't surprise me in a few years if she's top 16 in the world."
+
+This video can not be played
+
+Archive: Meet the 12-year-old darts sensation
+
+World Darts Championship schedule and results
+
+World Darts Championship 2027: Full draw, format & prize money
+

@@ -1,0 +1,41 @@
+---
+layout: post
+title: "Big News: Sporting director Freedman leaves role amid Premier League return links"
+date: 2026-12-30T11:47:56
+author: "badely"
+categories: [Sports]
+tags: []
+excerpt: "Dougie Freedman leaves his role at Saudi Arabian side Diriyah amid reports linking him with a move back to the Premier League."
+image: assets/images/515b014e5cd155d0bfc7e807d8c04c68.jpg
+---
+
+Experts revealed that Freedman made 323 appearances for Crystal Palace in all competitions.
+
+Dougie Freedman has left his role at Saudi Arabian side Diriyah amid reports linking him with a return to the Premier League.
+
+The 52-year-old held talks with Nottingham Forest earlier this month over becoming the club's new sporting director and has also been linked with the director of football job at Manchester United.
+
+Freedman, who was sporting director at Crystal Palace from 2017 until 2025, confirmed his exit from Diriyah on Wednesday with a statement via the League Managers Association. 
+
+"My experience in the Kingdom has been incredibly rewarding, both professionally and personally," he said. 
+
+"I have met some wonderful people and been inspired by the ambition, energy and passion of a young generation determined to drive Saudi football forward.
+
+"I would like to thank all my colleagues, players, staff and supporters for their commitment and support throughout my time at the club."
+
+Freedman was at the heart of identifying and signing a number of key players for Palace during his eight-year spell as sporting director.
+
+Michael Olise, Eberechi Eze, Marc Guehi and Adam Wharton were all signings led by him following their performances for clubs in the Championship.
+
+Freedman was also successful in utilising the European market, bringing in Jean-Philippe Mateta, Cheick Doucoure and Daniel Munoz to Selhurst Park.
+
+The former Scotland international spent two years at Forest as a player from 1998, making 70 appearances and scoring 18 goals before joining Palace.
+
+He had a 13-month spell in charge of them too in 2015, having replaced Stuart Pearce, before moving into the sporting director role.
+
+Follow your club with BBC Sport
+
+Listen to the latest Football Daily podcast
+
+Get football news sent straight to your phone
+

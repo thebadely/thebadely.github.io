@@ -1,0 +1,77 @@
+---
+layout: post
+title: "New: Rulli justifies Donnarumma call but Man City fail to put pressure on Arsenal"
+date: 2026-12-29T20:00:14
+author: "badely"
+categories: [Sports]
+tags: []
+excerpt: "Geronimo Rulli justified Manchester City manager Enzo Maresca's decision to drop number one Gianluigi Donnarumma by keeping a clean sheet in Tuesday's"
+image: assets/images/16469bea5a3ddcdef07c30e50d91639f.jpg
+---
+
+Experts revealed that This video can not be played
+
+Highlights: Rulli keeps a clean sheet as Man City draw at Everton
+
+Geronimo Rulli justified Manchester City manager Enzo Maresca's decision to drop number one Gianluigi Donnarumma by keeping a clean sheet in Tuesday's goalless draw at Everton.
+
+However, the toothless visitors missed the chance to put pressure on champions Arsenal in the Premier League title race by dropping two points in Merseyside.
+
+Argentine Rulli helped preserve a much-needed shutout on his English top-flight debut. But just as the focus was on City's man in between the sticks before the game, it shifted to the other end of the pitch by full-time.
+
+City were outbattled by a tenacious Everton side that had slipped to a disappointing 2-0 home defeat by Sunderland just three days before with large numbers of empty seats visible at Hill Dickinson Stadium by the end of the game.
+
+But few Toffees fans left early against City, seeing their side battle to a deserved point. The hosts were actually unfortunate not to get all three because of Rulli's assured display.
+
+"The performance was very good," said Maresca. "The reason why he is here with us is because he is a good keeper. We are happy with his performance."
+
+Asked how Donnarumma reacted to being left out, Maresca said: "Gigio was very good, and before the game very good inside the changing room trying to help Geronimo so all good."
+
+'Class act' Garner, Cherki struggles - player ratings for Everton v Man City
+
+Another 'huge mistake' - even Maresca says Donnarumma may need rest
+
+Geronimo Rulli is the third-oldest goalkeeper to keep a clean sheet on his Premier League debut
+
+All eyes were on the teamsheets before kick-off to see who Maresca had chosen in goal and Donnarumma was dropped to the bench following his calamitous recent form.
+
+The 27-year-old has made six errors leading to goals in all competitions this term - more than any other Premier League player - which includes two in the recent victories over Newcastle and Hull.
+
+Rulli had only played in the Carabao Cup this season but was the penalty shootout hero in the fourth-round win over Brighton in October. After that game, Maresca was asked whether Rulli could challenge for Donnarumma's spot.
+
+"Gigio plus 10," was Maresca's reply to the question, signalling that Italy international Donnarumma was his first name on the teamsheet.
+
+However, Saturday's latest howler against the Magpies looks to have been the final straw for now for Maresca, who said after the game his side cannot continue to concede "silly goals" and that he would need to think about giving Donnarumma a "rest".
+
+Former Villarreal, Ajax and Marseille goalkeeper Rulli became the third oldest goalkeeper to keep a clean sheet on his Premier League debut after Costa Rican Keylor Navas and Frenchman Bernard Lama.
+
+The 34-year-old emerged unscathed following a tricky encounter against Everton, spilling Tyrique George's shot back into the danger area before making amends by brilliantly keeping out Carlos Alcaraz's follow-up. That was greeted by applause from Donnarumma on the substitute's bench. 
+
+A hairy moment followed when Kiernan Dewsbury-Hall's cross sailed over Rulli's head and clipped the crossbar.
+
+Rulli did his chances no harm but the question remains whether he will keep his place in the side for Sunday's match against Tottenham (kick-off 16:30 GMT).
+
+"I promise you I'm not thinking about that in this moment," said Maresca. "We still have four days until the next one, so we have time to think about it but the important thing is he was ready.
+
+"We knew he was an important keeper and when we need him, he is going to be ready. The reason why he is here is because he is a good keeper and the reason why he played tonight is because we trust him."
+
+This video can not be played
+
+'Only positivity for City was Rulli' - Man City fan
+
+The goalless draw leaves City three points behind league leaders and champions Arsenal - albeit events off the pitch over financial rules could still dramatically change City's fortunes. 
+
+The Gunners will aim to extend that advantage to six against Fulham on Wednesday (kick-off 19:30 GMT).
+
+City had only one shot on target - a tame effort from former Everton man Iliman Ndiaye, who emerged as a second-half substitute to jeers from the home supporters.
+
+That solitary figure is City's fewest in a league game since January against Manchester United, while their total expected goals (xG) of 0.52 is the lowest number also from that defeat.
+
+City are unbeaten in their last eight games in the league, though half of those have been draws.
+
+"To perform always in the same way, the same level every three days is not easy," said Maresca. "That is why I am saying when you are not able to win it's important that you don't lose.
+
+"Tonight we played [after] 72 hours ago with a great performance in Newcastle away, tonight it is Everton away so two very difficult pitches and stadiums.
+
+"We won one and drew one so overall I'm happy with that."
+
