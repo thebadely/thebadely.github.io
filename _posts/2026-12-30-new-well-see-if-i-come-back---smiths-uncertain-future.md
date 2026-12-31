@@ -1,0 +1,91 @@
+---
+layout: post
+title: "New: 'We'll see if I come back' - Smith's uncertain future"
+date: 2026-12-30T15:16:28
+author: "badely"
+categories: [Sports]
+tags: []
+excerpt: "Former Australia captain Steve Smith says 'we'll see if I come back' to the Melbourne Cricket Ground (MCG) after rain denied New Zealand a chance to s"
+image: assets/images/b6c9395450c3335bc8e4cebb2a351706.jpg
+---
+
+According to new developments, Steve Smith has scored 286 runs at an average of 47.66 in the series against New Zealand
+
+Third Test, Melbourne (day five of five)
+
+Australia 228 (Cummins 58; Ravindra 4-14) & 346 (S Smith 84; N Smith 6-77)
+
+New Zealand 374 (Blundell 112; Green 2-41) & 27-1 (Conway 19)
+
+Match drawn; New Zealand lead the series 1-0
+
+Scorecard
+
+Former Australia captain Steve Smith said "we'll see if I come back" to the Melbourne Cricket Ground after rain denied New Zealand a chance to seal a series victory.
+
+Amid media speculation about possible retirement, Smith denied he had talked to anyone about ending his Test career, but suggested he may not play again at the 100,000 capacity MCG, which hosts the famous Boxing Day Test each year.
+
+Smith made 84 in Australia's second innings, after resuming on day five of the third Test on 64 with his side on 233-4, 87 runs ahead of New Zealand.
+
+Having bowled Australia out for 346, the tourists set up an enthralling conclusion to the match, needing 201 from 45 overs.
+
+However, rain forced the sides off the field after two balls of the evening session, with New Zealand 27-1 in 6.2 overs.
+
+The result means the hosts can no longer win the four-match series and New Zealand only need to draw in Sydney next week to win just their second Test series in Australia and their first since December 1985.
+
+Australia started Wednesday's play hoping talisman Smith could help them grind out a draw.
+
+They lost Josh Inglis in the third over of the day, trapped lbw by Matt Henry, while Smith would become the third victim of his oppositional namesake Nathan, caught for 84 at first slip by Daryl Mitchell.
+
+Alex Carey was dismissed lbw by Rachin Ravindra for 28 before New Zealand's Smith wrapped up the innings, having Pat Cummins, Josh Hazlewood and Todd Murphy caught behind as he finished with figures of 6-77.
+
+New Zealand promoted Rachin Ravindra in place of captain Tom Latham, but it was his opening partner Devon Conway who set the early tone, hitting 19 from 21 balls. 
+
+Conway was run out by a direct hit from Inglis while attempting a quick single in the penultimate over before tea, before the Melbourne conditions denied New Zealand the chance to secure a famous victory.
+
+The Kiwis have been on top in all three matches in the series and have had the opportunity to win the game going into the final session in each encounter. 
+
+An ageing and injury-hit Australia side have struggled to challenge their Trans-Tasman rivals, with the home side needing to bat out a draw in Perth, before losing the Adelaide Test by 77 runs in a thrilling conclusion.
+
+They were second best in the rain-affected Melbourne Test, which also had a curtailed 27-over first day.
+
+"We played a lot of great cricket to come here on day five and give ourselves an opportunity to win a Test match," Latham said.
+
+"It's been three really good Test matches that have gone down pretty much to the last session. Unfortunately Mother Nature got in the way, but I think what we've done throughout this week has been really good."
+
+The fourth Test between the two sides starts on Monday, 4 January at the Sydney Cricket Ground (23:30 GMT, Sunday).
+
+Legendary Australia batter Smith was asked about his future by Seven Network following speculation he might soon end his international career.
+
+"I don't know if I'll come back here again," Smith responded. "Had a look around the ground [after being dismissed], soaked it all in. We'll see if I come back. I'm not sure."
+
+However, the 37-year-old said that speculation about him retiring was "all news to me". 
+
+"I haven't spoken to anyone about anything," he added. 
+
+"I'm enjoying it at the moment. [I'm] feeling good, looking forward to Sydney next week. Home Test for me, love playing there."
+
+Smith does not necessarily have to carry on until next winter to play at the MCG again as it is set to host the one-off Test against England from 11 March to celebrate 150 years of Test cricket.
+
+Before that Australia  are set to play a five-match Test series in India from 21 January to 3 March. 
+
+It is possible Australia may make changes for the anniversary Test after a busy winter and with one eye on their Ashes defence in England, which starts on 18 June.
+
+Smith is Australia's second-highest run-scorer in Tests with 11,289, sitting 2,089 runs behind Ricky Ponting, who has 13,378.
+
+The veteran has played 130 Tests for Australia since making his debut in the format in June 2010.
+
+He also played 170 ODIs and 67 T20s for his country, but retired from the 50-over format in 2025 and has not featured in 20-over cricket since 2024.
+
+Asked about Smith's potential retirement, Australia captain Pat Cummins said he would like the batter to "play for another 10 years".
+
+"I think he's hitting the ball beautifully. He seems in a really good place," added Cummins.
+
+"Even just as a cricket watcher, to see him go about his craft, you just see that's a master at work.
+
+"Only Steve will know when the time's right. But we've obviously got a lot of cricket coming up... and I firmly hope he's there, not only as a batter, but as a vice-captain as well."
+
+After the match New Zealand's players posed with their fans, who had provided vocal support throughout the match in Melbourne
+
+Notifications, social media and more with BBC Sport
+

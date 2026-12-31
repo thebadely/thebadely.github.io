@@ -1,0 +1,61 @@
+---
+layout: post
+title: "Breaking: Goalkeeper howler or referee being unclear - unpicking Dundee's bizarre Ibrox red card"
+date: 2026-12-31T00:06:24
+author: "badely"
+categories: [Sports]
+tags: []
+excerpt: "Dundee goalkeeper Owen Goodman was sent off in bizarre circumstances at Ibrox on Wednesday, but was he a victim of miscommunication?"
+image: assets/images/6291126184973694cb8ec3e8109dbeef.jpg
+---
+
+Let's dive into the details: This video can not be played
+
+Bizarre red for Dundee goalkeeper after drop ball
+
+Dundee goalkeeper Owen Goodman stood with his arms wide in bemusement as Rangers midfielder Tochi Chukwuani grinned and applauded him off the Ibrox pitch.
+
+Goodman was sent off in the 11th minute for denying a goalscoring opportunity, picking up the ball outside his box after referee Calum Scott had dropped the ball at his feet.
+
+The Canada international was clearly staggered by the decision and his blunder was aggravated when Kim Min-Su's shot from the subsequent free-kick deflected off the wall and into the bottom corner. 
+
+Rangers went on to win 3-0 without getting out of second or third gear.
+
+"A bit confusing," Dundee interim manager David Longwell said of the red card.  "Our goalkeeper thought it was a foul. 
+
+"Obviously the ball had hit off the ref and [the ref] is saying he said it was a drop ball. Our keeper never got that from him. I don't know if it was clear enough.
+
+"He's picked it up because he was going to reset play. They then get the free-kick and I think VAR have sent him off, which is mad.
+
+"Why would he pick it up if he thought it was a drop ball?
+
+"He was adamant the referee wasn't clear enough. He thought it was a free-kick. It's hard enough to come here with 11 men and then for something as innocuous as that... it's really difficult to deal with."
+
+Rangers beat Dundee after comical red card to stay four clear
+
+Visit our Dundee page for all the latest news, analysis and fan views
+
+Referee Scott had been struck by the ball as Dundee cleared a corner, resulting in the drop ball. Given the circumstances, former Rangers, Hearts and Motherwell midfielder Andy Halliday says Goodman can have no excuses.
+
+"Owen Goodman's played football long enough to know if the ball hits the referee, it's not a free-kick, it's a drop ball," Halliday said. "Maybe there was an element of not enough communication, but you should know the rules."
+
+Former top-flight referee Bobby Madden took to social media to dispute Scott's decision and believes Goodman should not have been sent off.
+
+"This is an incredibly poorly managed and hastily carried out procedure," Madden said. "You can see  from his body language, the goalkeeper is unsure if it's a free-kick or a drop ball.
+
+"If you look at the point he first handles the ball, this is not denying an obvious goal-scoring opportunity. The [Rangers] player is far enough away for this to be considered an incidental handball offence. 
+
+"This is a mistake because of poor communication by the referee. The appropriate restart would be a free-kick to Rangers and no card."
+
+Even Rangers boss Derek McInnes felt the decision was harsh on Dundee.
+
+"The only thing I would say in the referee's defence is that it's technically probably a red card, but it does seem really harsh," he said. 
+
+"The only thing I would say is I wouldn't get my goalkeeper to play a bounce ball.
+
+"Obviously the keeper has assumed it's a free-kick and by doing that, he's paid the ultimate penalty with the red card. It looked harsh on Dundee at the time."
+
+Highlights: Rangers v Dundee
+
+30/12/26
+
