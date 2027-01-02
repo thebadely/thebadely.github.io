@@ -1,0 +1,89 @@
+---
+layout: post
+title: "New: My best friend tried to be my surrogate three times after cancer left me infertile"
+date: 2027-01-02T07:42:58
+author: "badely"
+categories: [Health]
+tags: []
+excerpt: "Jordan went through three rounds of IVF to try and make her best friend's dream of having a child come true."
+image: assets/images/2042d7cd9a07bbee633aad04f0955ae5.jpg
+---
+
+Experts revealed that Jordan, left, was desperate to help her best friend Josie become a mother
+
+When Josie Slee was diagnosed with cervical cancer aged just 23, the course of her whole life changed.
+
+As a result of her treatment Josie, now 34, is unable to have children despite an operation to lift her ovaries, so she froze her eggs to protect her future.
+
+Her best friend Jordan Barker offered to be a surrogate to realise Josie's dream of having a baby, but three embryo transfers were not successful.
+
+Their friendship grew, and the pair now run a jewellery shop in Swansea - which they view as an "escape" from life's challenges.
+
+Josie said she was diagnosed on 18 December 2015 after "going back and forth to the hospital and doctors for ages", with cervical cancer not initially considered because she was so young.
+
+Swansea Bay University Health Board was asked to comment.
+
+She said: "I knew something wasn't right and I wasn't feeling very well but because of my age I wasn't taken very seriously.
+
+"I actually remembered once I was in my mum's kitchen and I had been to the doctors loads, and I was like 'I'm not going again because they're fobbing me off'."
+
+Josie's cancer was stage two by the time she was diagnosed, which she says brought mixed feelings.
+
+"It was a lot of shock but also a part of me was like 'oh right', I felt a bit reassured that someone had listened and I wasn't going mad," she said.
+
+She had an operation to lift her ovaries to "try and save my fertility", followed by five rounds of chemotherapy, three rounds of brachytherapy and 27 of radiotherapy which she said was "really intense".
+
+"It was really hard because I could see everyone else doing normal things that somebody my age should be doing," Josie said.
+
+"And everybody in the cancer unit is old, older than me, so it just felt really surreal and I felt really frightened."
+
+Josie Slee's first holiday after her diagnosis 
+
+With her mother and grandmother an important part of her life, Josie says she felt it was a natural path to want to become a mother.
+
+"Growing up, everybody thinks that you can just have children, you don't really talk to kids about not being able to have them," she said.
+
+But after all three rounds of IVF failed, Josie is having to face the prospect of never becoming a parent.
+
+"It's taken a long time to deal with that and process it, I don't think it's fully something I'll ever be OK with," she said.
+
+"The grief I think is something that will never leave you."
+
+Jordan said after struggling to support Josie through her treatment, she realised there was a way she could help.
+
+"During the time she was unwell there was very little I could do to help and support," she said.
+
+"She couldn't have company, she didn't want gifts, it was very difficult to keep in contact because she was so poorly.
+
+"Although I was there I didn't feel like I was actually able to help, so when the opportunity arose that she needed a surrogate, I already had a girl myself and I knew how the process works in having a baby."
+
+She began the process in 2022 with the first embryo transfer, and the third and final attempt was in 2024.
+
+"It was something that felt really natural to do it for her, there was never a question in my mind of me not being able to do it for whatever reason," she said.
+
+"It was a really long rollercoaster of emotions, disappointment, anticipation, it was a lot."
+
+The cancer treatment left Josie Slee infertile 
+
+Josie says despite the challenges she has faced, her friendships has helped.
+
+"Friendship is important because it's reassuring, it makes you feel normal when you're going through something," Josie said. 
+
+"They remind you who you are."
+
+Jordan added: "I think friendship was extremely important when we were doing the surrogacy journey, because you know each other inside out so you can have a feel of when somebody needs company or chats and you can also pick up when they need space."
+
+Now running a business together, the pair say it has been like therapy.
+
+"It's like my baby as well," Josie said.
+
+Jordan added that the shop was "our safe space and your [Josie's] heaven.
+
+"There's something about the space that makes people share, it's very cosy and intimate."
+
+Woman has to wear stoma bag after developing E. coli following Egypt holiday
+
+Woman caught smuggling Â£400,000 worth of cannabis from Thailand to UK
+
+Storm Eric snow shuts roads and causes train cancellations in Wales
+

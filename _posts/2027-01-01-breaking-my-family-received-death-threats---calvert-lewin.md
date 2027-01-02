@@ -1,0 +1,75 @@
+---
+layout: post
+title: "Breaking: My family received death threats - Calvert-Lewin"
+date: 2027-01-01T23:00:55
+author: "badely"
+categories: [Sports]
+tags: []
+excerpt: "Leeds United striker Dominic Calvert-Lewin says that his family received death threats when he left Everton in 2025."
+image: assets/images/2d1a6198263d9346e25096a09e8e295e.jpg
+---
+
+It has been recently reported that This video can not be played
+
+Premier League highlights: Leeds United 3-1 Everton
+
+Leeds United striker Dominic Calvert-Lewin said scoring against former club Everton was about "more than football" after revealing that his family received death threats when he left the Toffees in 2025.
+
+Calvert-Lewin has been in brilliant form this season and scored his 12th Premier League goal of the campaign as Leeds easily beat Everton 3-1.
+
+The England international scored 71 times for Everton before moving to Elland Road on a free transfer.
+
+Asked if he enjoyed scoring against his former club, he told Sky Sports: "I did yeah."
+
+The 29-year-old added: "It was a difficult ending to my Everton career, I was there a long time. For me, this is football. When I left it was difficult because my wife put out a post on Instagram supporting me and she received a lot of backlash for that.
+
+"My family received death threats and things like that, so for me today it was more than football.
+
+"I play for the badge on the front but also for the name on the back and today I was representing the Calvert-Lewin household."
+
+Calvert-Lewin scored 21 goals for Everton in all competitions in 2020-21 but injuries restricted his appearances at the end of his spell on Merseyside.
+
+Last season, he hit 15 for his new club and his strike past Jordan Pickford on New Year's Day saw him become the fourth Leeds player to score 10 home goals in a Premier League campaign, after Lee Chapman, Mark Viduka and Jimmy Floyd Hasselbaink.
+
+Manager Daniel Farke said his striker showed a cool head after scoring again.
+
+He said: "He's always fired up and wants to represent the white shirt. He is also mature enough not to be over motivated, he found a good balance with fire in the heart but cool in the head. He knows everyone loves him here.
+
+"We didn't speak too much before hand, it is emotional for a player. But this is something for Dom, he is mature and experienced, he has a family and is a father. If he wants to speak we are here for him, but it is good to get this fixture out of the way."
+
+This video can not be played
+
+Premier League: Leeds United 3-1 Everton - Daniel Farke post-match interview
+
+Former England midfielder Jamie Redknapp called the abuse "unacceptable".
+
+Speaking after the match on Sky Sports, the former Liverpool and Tottenham midfielder said: "Family means more, that's unacceptable.
+
+"There is so much of it now on social media where people unfortunately can just write the most horrendous things and get away with it. It's not acceptable.
+
+"No one should have to suffer that kind of abuse. When you're a footballer, you go on to that pitch knowing you're going to get horrendous stick, but once you get out of football you shouldn't have to have your family drawn into it."
+
+Leeds midfielder Sean Longstaff, who also scored in the win, called Calvert-Lewin a "special player".
+
+He said: "[The threats] are not something Dom has ever brought up to us, but it's not nice when you hear those types of things.
+
+"When any player plays against a former team you want them to get one over on old friends, old managers, old fans, whatever it is. I am really happy for Dom, and as long as we can keep on putting him in positions to succeed then we will be a successful team.
+
+"Dom is a special player. I've been privileged to play with unbelievable strikers like Callum Wilson and Alexander Isak. Dom has been incredible."
+
+Moyes 'knows Everton DNA' - but can he stop their slump?
+
+Only Erling Haaland (16) has more Premier League goals this season than Dominic Calvert-Lewin (12)
+
+Follow Leeds United on BBC Sounds
+
+Pre-match, post-match and topical Whites content
+
+ 
+
+Subscribe and listen for everything you love about Leeds
+
+Latest Leeds United news, analysis and fan views
+
+Listen to the latest Don't Go To Bed Just Yet podcast
+
